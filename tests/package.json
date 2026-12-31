@@ -1,0 +1,9 @@
+{
+  "name": "payday-ledger-tests",
+  "private": true,
+  "description": "Browser tests for the app screens, with a fake Android bridge. Writes screenshots to tests/out/.",
+  "scripts": {
+    "test": "mkdir -p out && node features.test.js && node languages.test.js && node pro-and-backup.test.js && node design3.test.js"
+  },
+  "devDependencies": { "playwright": "^1.48.0" }
+}

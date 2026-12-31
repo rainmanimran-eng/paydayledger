@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android Auto Backup (Android 6 to 11). Saves the ledger, goal photos and safety copies to the user's Google account.
+     Google Drive connection details are left out on purpose: after a reinstall the user reconnects Drive. -->
+<full-backup-content>
+    <include domain="file" path="."/>
+    <include domain="sharedpref" path="pl.xml"/>
+</full-backup-content>

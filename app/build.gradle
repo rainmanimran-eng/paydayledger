@@ -1,0 +1,60 @@
+plugins { id 'com.android.application' }
+
+// Pro is switched on/off in ONE place: ProConfig.java (PRO_ENABLED). This build reads that line:
+//  - false: no billing library, no billing code, no BILLING permission in the app.
+//  - true:  adds Google Play Billing Library and the pro/BillingPro.java code.
+def proEnabled = (file('src/main/java/com/imran/paydayledger/ProConfig.java').text =~ /PRO_ENABLED\s*=\s*true/).find()
+println "Payday Ledger: PRO_ENABLED = ${proEnabled}"
+
+android {
+    namespace 'com.imran.paydayledger'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.imran.paydayledger'
+        minSdk 23
+        targetSdk 36
+        versionCode 3          // raise by 1 for every Play Store upload
+        versionName '3.0'
+    }
+
+    // Signing secrets live in keystore.properties + release.keystore at the project root.
+    // Both are git-ignored: never commit them. Same key as v1, so updates install over the old app.
+    def ksFile = rootProject.file('keystore.properties')
+    def ks = new Properties()
+    if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+
+    signingConfigs {
+        release {
+            if (ksFile.exists()) {
+                storeFile rootProject.file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksFile.exists()) signingConfig signingConfigs.release
+        }
+        debug {
+            if (ksFile.exists()) signingConfig signingConfigs.release   // same key as release, so a debug build installs over the Play version
+        }
+    }
+
+    sourceSets {
+        main { if (proEnabled) java.srcDirs += 'src/pro/java' }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    if (proEnabled) implementation 'com.android.billingclient:billing:9.1.0'
+}

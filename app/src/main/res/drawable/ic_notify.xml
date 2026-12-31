@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small white icon for payday reminders (status bar) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M26,49a24,24 0 0,1 48,0z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M20.5,52h59a4.5,4.5 0 0,1 0,9h-59a4.5,4.5 0 0,1 0,-9z"/>
+    <path android:fillColor="#AAFFFFFF" android:pathData="M30.5,66h39a3.5,3.5 0 0,1 0,7h-39a3.5,3.5 0 0,1 0,-7z"/>
+    <path android:fillColor="#66FFFFFF" android:pathData="M41,78h18a3,3 0 0,1 0,6h-18a3,3 0 0,1 0,-6z"/>
+</vector>

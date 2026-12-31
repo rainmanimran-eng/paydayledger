@@ -1,0 +1,627 @@
+﻿key,English,Bangla,Malayalam,Tagalog,Bangla comments,Malayalam comments,Tagalog comments,Where it appears
+_name,English,বাংলা,മലയാളം,Tagalog,,,,Language name shown in the language picker
+_hint,English,Bangla,Malayalam,Filipino,,,,Language name shown in the language picker
+app_name,Payday Ledger,পেডে লেজার,പേഡേ ലെഡ്ജർ,Payday Ledger,,,,
+nav_home,Home,হোম,ഹോം,Home,,,,"Bottom menu (very short, 1-2 words)"
+nav_activity,Activity,হিসাব,കണക്കുകൾ,Listahan,,,,"Bottom menu (very short, 1-2 words)"
+nav_stats,Statistics,পরিসংখ্যান,വിശകലനം,Statistics,,,,"Bottom menu (very short, 1-2 words)"
+nav_stats_short,Stats,হিসাব-নিকাশ,വിശകലനം,Stats,,,,"Bottom menu (very short, 1-2 words)"
+add_entry,Add entry,নতুন হিসাব,പുതിയ കണക്ക്,Magdagdag,,,,
+rail_foot,Saved on this phone. Amounts in {cur}.,এই ফোনেই রাখা আছে। সব টাকা {cur}-এ।,ഈ ഫോണിൽ തന്നെ സൂക്ഷിച്ചിരിക്കുന്നു. തുകകൾ {cur} ൽ.,Naka-save sa phone na ito. Ang halaga ay nasa {cur}.,,,,
+prev_month,Previous month,আগের মাস,മുൻ മാസം,Nakaraang buwan,,,,
+next_month,Next month,পরের মাস,അടുത്ത മാസം,Susunod na buwan,,,,
+close,Close,বন্ধ করুন,അടയ്ക്കുക,Isara,,,,
+cancel,Cancel,বাতিল,വേണ്ട,Huwag na,,,,
+not_now,Not now,এখন না,ഇപ്പോൾ വേണ്ട,Mamaya na,,,,
+edit,Edit,বদলান,മാറ്റുക,Baguhin,,,,
+add,Add,যোগ করুন,ചേർക്കുക,Idagdag,,,,
+copy,Copy,কপি,കോപ്പി,Kopyahin,,,,
+copied,Copied,কপি হয়েছে,കോപ്പി ചെയ്തു,Nakopya na,,,,
+name,Name,নাম,പേര്,Pangalan,,,,
+note,Note,নোট,കുറിപ്പ്,Tala,,,,
+optional,Optional,না দিলেও চলবে,നിർബന്ധമില്ല,Hindi kailangan,,,,
+date,Date,তারিখ,തീയതി,Petsa,,,,
+category,Category,খাত,വിഭാഗം,Kategorya,,,,
+source,Source,কোথা থেকে,എവിടെ നിന്ന്,Galing saan,,,,
+none_yet,None added yet.,এখনো কিছু যোগ করা হয়নি।,ഇതുവരെ ഒന്നും ചേർത്തിട്ടില്ല.,Wala pang naidagdag.,,,,
+tap_again_delete,Tap again to delete,মুছতে আবার চাপুন,മായ്ക്കാൻ വീണ്ടും തൊടുക,Pindutin ulit para burahin,,,,
+month_1,January,জানুয়ারি,ജനുവരി,Enero,,,,Month name — Singular form (when the number is 1). Leave empty if your language does not need it
+month_2,February,ফেব্রুয়ারি,ഫെബ്രുവരി,Pebrero,,,,Month name
+month_3,March,মার্চ,മാർച്ച്,Marso,,,,Month name
+month_4,April,এপ্রিল,ഏപ്രിൽ,Abril,,,,Month name
+month_5,May,মে,മേയ്,Mayo,,,,Month name
+month_6,June,জুন,ജൂൺ,Hunyo,,,,Month name
+month_7,July,জুলাই,ജൂലൈ,Hulyo,,,,Month name
+month_8,August,আগস্ট,ഓഗസ്റ്റ്,Agosto,,,,Month name
+month_9,September,সেপ্টেম্বর,സെപ്റ്റംബർ,Setyembre,,,,Month name
+month_10,October,অক্টোবর,ഒക്ടോബർ,Oktubre,,,,Month name
+month_11,November,নভেম্বর,നവംബർ,Nobyembre,,,,Month name
+month_12,December,ডিসেম্বর,ഡിസംബർ,Disyembre,,,,Month name
+mon_1,Jan,জানু,ജനു,Ene,,,,Short month name (3-5 letters) — Singular form (when the number is 1). Leave empty if your language does not need it
+mon_2,Feb,ফেব্রু,ഫെബ്രു,Peb,,,,Short month name (3-5 letters)
+mon_3,Mar,মার্চ,മാർ,Mar,,,,Short month name (3-5 letters)
+mon_4,Apr,এপ্রিল,ഏപ്രി,Abr,,,,Short month name (3-5 letters)
+mon_5,May,মে,മേയ്,May,,,,Short month name (3-5 letters)
+mon_6,Jun,জুন,ജൂൺ,Hun,,,,Short month name (3-5 letters)
+mon_7,Jul,জুলাই,ജൂലൈ,Hul,,,,Short month name (3-5 letters)
+mon_8,Aug,আগস্ট,ഓഗ,Ago,,,,Short month name (3-5 letters)
+mon_9,Sep,সেপ্ট,സെപ്റ്റ,Set,,,,Short month name (3-5 letters)
+mon_10,Oct,অক্টো,ഒക്ടോ,Okt,,,,Short month name (3-5 letters)
+mon_11,Nov,নভে,നവം,Nob,,,,Short month name (3-5 letters)
+mon_12,Dec,ডিসে,ഡിസം,Dis,,,,Short month name (3-5 letters)
+wd_0,Sun,রবি,ഞായർ,Lin,,,,Short weekday name
+wd_1,Mon,সোম,തിങ്കൾ,Lun,,,,Short weekday name — Singular form (when the number is 1). Leave empty if your language does not need it
+wd_2,Tue,মঙ্গল,ചൊവ്വ,Mar,,,,Short weekday name
+wd_3,Wed,বুধ,ബുധൻ,Miy,,,,Short weekday name
+wd_4,Thu,বৃহস্পতি,വ്യാഴം,Huw,,,,Short weekday name
+wd_5,Fri,শুক্র,വെള്ളി,Biy,,,,Short weekday name
+wd_6,Sat,শনি,ശനി,Sab,,,,Short weekday name
+fmt_month_year,{month} {year},{month} {year},{month} {year},{month} {year},,,,Date format. Keep the {placeholders}; you may change the order
+fmt_day,{wd} {d} {mon},"{wd}, {d} {mon}","{wd}, {d} {mon}","{wd}, {d} {mon}",,,,Date format. Keep the {placeholders}; you may change the order
+fmt_date,{d} {mon} {year},{d} {mon} {year},{d} {mon} {year},{d} {mon} {year},,,,Date format. Keep the {placeholders}; you may change the order
+fmt_datetime,"{date}, {time}","{date}, {time}","{date}, {time}","{date}, {time}",,,,Date format. Keep the {placeholders}; you may change the order
+type_income,Income,আয়,വരവ്,Kita,,,,Kind of entry
+type_expense,Expense,খরচ,ചെലവ്,Gastos,,,,Kind of entry
+type_save,Savings,জমা,സമ്പാദ്യം,Ipon,,,,Kind of entry
+type_invest,Investment,বিনিয়োগ,നിക്ഷേപം,Puhunan,,,,Kind of entry
+add_type_income,Add income,আয় যোগ করুন,വരവ് ചേർക്കുക,Idagdag ang kita,,,,Button
+add_type_expense,Add expense,খরচ যোগ করুন,ചെലവ് ചേർക്കുക,Idagdag ang gastos,,,,Button
+add_type_save,Add savings,জমা যোগ করুন,സമ്പാദ്യം ചേർക്കുക,Idagdag ang ipon,,,,Button
+add_type_invest,Add investment,বিনিয়োগ যোগ করুন,നിക്ഷേപം ചേർക്കുക,Idagdag ang puhunan,,,,Button
+added_type_income,Income added,আয় যোগ হয়েছে,വരവ് ചേർത്തു,Naidagdag ang kita,,,,Short message after saving
+added_type_expense,Expense added,খরচ যোগ হয়েছে,ചെലവ് ചേർത്തു,Naidagdag ang gastos,,,,Short message after saving
+added_type_save,Savings added,জমা যোগ হয়েছে,സമ്പാദ്യം ചേർത്തു,Naidagdag ang ipon,,,,Short message after saving
+added_type_invest,Investment added,বিনিয়োগ যোগ হয়েছে,നിക്ഷേപം ചേർത്തു,Naidagdag ang puhunan,,,,Short message after saving
+kind_need,need,দরকারি,ആവശ്യം,kailangan,,,,
+kind_want,want,শখের,ആഗ്രഹം,gusto lang,,,,
+cat_housing,Rent & room,ভাড়া ও রুম,വാടകയും മുറിയും,Upa at kwarto,,,,Category name (short)
+cat_groceries,Groceries,বাজার-সদাই,പലചരക്ക്,Grocery,,,,Category name (short)
+cat_bills,Bills,বিল,ബില്ലുകൾ,Bayarin,,,,Category name (short)
+cat_transport,Transport,যাতায়াত,യാത്രാച്ചെലവ്,Pamasahe,,,,Category name (short)
+cat_health,Health & medicine,স্বাস্থ্য ও ওষুধ,ആരോഗ്യവും മരുന്നും,Kalusugan at gamot,,,,Category name (short)
+cat_education,Education,পড়াশোনা,പഠനം,Pag-aaral,,,,Category name (short)
+cat_family,Family support,পরিবারের খরচ,വീട്ടുചെലവ്,Para sa pamilya,,,,Category name (short)
+cat_senthome,Sent home,দেশে পাঠানো,നാട്ടിലേക്ക് അയച്ചത്,Padala sa bahay,,,,Category name (short)
+cat_dining,Eating out,বাইরে খাওয়া,പുറത്തുനിന്ന് ഭക്ഷണം,Kain sa labas,,,,Category name (short)
+cat_shopping,Shopping,কেনাকাটা,ഷോപ്പിംഗ്,Shopping,,,,Category name (short)
+cat_entertainment,Fun & outings,ঘোরাঘুরি ও বিনোদন,"വിനോദം, ഔട്ടിംഗ്",Gala at libangan,,,,Category name (short)
+cat_subs,Subscriptions,মাসিক সাবস্ক্রিপশন,സബ്സ്ക്രിപ്ഷൻ,Subscription,,,,Category name (short)
+cat_travel,Travel,ভ্রমণ,യാത്ര,Biyahe,,,,Category name (short)
+cat_personal,Barber & care,নাপিত ও যত্ন,ബാർബറും പരിചരണവും,Barbero at personal care,,,,Category name (short)
+cat_gifts,Gifts & Eid,উপহার ও ঈদ,സമ്മാനങ്ങളും പെരുന്നാളും,Regalo at Eid,,,,Category name (short)
+cat_other,Other,অন্যান্য,മറ്റുള്ളവ,Iba pa,,,,Category name (short)
+cat_salary,Salary,বেতন,ശമ്പളം,Sahod,,,,Category name (short)
+cat_freelance,Side work,বাড়তি কাজ,സൈഡ് ജോലി,Sideline,,,,Category name (short)
+cat_bonus,Bonus,বোনাস,ബോണസ്,Bonus,,,,Category name (short)
+cat_business,Business,ব্যবসা,ബിസിനസ്,Negosyo,,,,Category name (short)
+cat_rental,Rent received,ভাড়া থেকে আয়,കിട്ടിയ വാടക,Upang natanggap,,,,Category name (short)
+cat_gift,Gift received,উপহার পাওয়া,കിട്ടിയ സമ്മാനം,Regalong natanggap,,,,Category name (short)
+cat_other-in,Other income,অন্য আয়,മറ്റ് വരവ്,Ibang kita,,,,Category name (short)
+cat_emergency,Emergency money,বিপদের টাকা,അത്യാവശ്യത്തിനുള്ള പണം,Pang-emergency,,,,Category name (short)
+cat_general,General savings,সাধারণ জমা,പൊതു സമ്പാദ്യം,Ipon,,,,Category name (short)
+cat_goal,For my goal,আমার লক্ষ্যের জন্য,എന്റെ ലക്ഷ്യത്തിന്,Para sa goal ko,,,,Category name (short)
+cat_stocks,Shares,শেয়ার,ഓഹരി,Stocks,,,,Category name (short)
+cat_funds,Funds,ফান্ড,ഫണ്ട്,Funds,,,,Category name (short)
+cat_gold,Gold,সোনা,സ്വർണം,Ginto,,,,Category name (short)
+cat_retirement,Retirement,অবসরের জন্য,റിട്ടയർമെന്റ്,Pang-retiro,,,,Category name (short)
+cat_crypto,Crypto,ক্রিপ্টো,ക്രിപ്റ്റോ,Crypto,,,,Category name (short)
+cat_other-inv,Other investment,অন্য বিনিয়োগ,മറ്റ് നിക്ഷേപം,Ibang puhunan,,,,Category name (short)
+demo_banner,<b>Example month.</b> These numbers are made up to show how the app works. Add your salary to start your own.,<b>উদাহরণ মাস।</b> অ্যাপটি কীভাবে কাজ করে দেখাতে এই হিসাবগুলো বানানো। নিজের হিসাব শুরু করতে আপনার বেতন যোগ করুন।,<b>ഉദാഹരണ മാസം.</b> ആപ്പ് എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് കാണിക്കാനുള്ള കണക്കുകളാണ് ഇവ. സ്വന്തം കണക്ക് തുടങ്ങാൻ നിങ്ങളുടെ ശമ്പളം ചേർക്കുക.,<b>Halimbawang buwan.</b> Gawa-gawa lang ang mga numerong ito para makita mo kung paano gumagana ang app. Ilagay ang sahod mo para magsimula.,,,,Example data shown before the user starts
+demo_locked,This is example data. Start your own ledger first.,এগুলো উদাহরণ। আগে নিজের হিসাব শুরু করুন।,ഇത് ഉദാഹരണമാണ്. ആദ്യം സ്വന്തം കണക്ക് തുടങ്ങുക.,Halimbawa lang ito. Simulan muna ang sarili mong listahan.,,,,Example data shown before the user starts
+start_ledger,Start my ledger,আমার হিসাব শুরু করি,എന്റെ കണക്ക് തുടങ്ങാം,Simulan ang listahan ko,,,,
+demo_goal_house,House in my village,গ্রামে নিজের বাড়ি,നാട്ടിൽ ഒരു വീട്,Bahay sa probinsya,,,,Example data shown before the user starts
+demo_rent,Room rent,রুম ভাড়া,റൂം വാടക,Upa sa kwarto,,,,Example data shown before the user starts
+demo_internet,Home internet,বাসার ইন্টারনেট,വീട്ടിലെ ഇന്റർനെറ്റ്,Internet sa bahay,,,,Example data shown before the user starts
+demo_mobile,Mobile plan,মোবাইল প্যাকেজ,മൊബൈൽ പ്ലാൻ,Mobile plan,,,,Example data shown before the user starts
+demo_streaming,Streaming,ভিডিও অ্যাপ,വീഡിയോ ആപ്പ്,Streaming,,,,Example data shown before the user starts
+demo_gym,Gym,জিম,ജിം,Gym,,,,Example data shown before the user starts
+demo_salary,Monthly salary,মাসের বেতন,മാസ ശമ്പളം,Buwanang sahod,,,,Example data shown before the user starts
+demo_freelance,Weekend side job,ছুটির দিনের কাজ,വാരാന്ത്യ ജോലി,Sideline tuwing weekend,,,,Example data shown before the user starts
+demo_gold,Gold savings,সোনায় জমা,സ്വർണ സമ്പാദ്യം,Ipon sa ginto,,,,Example data shown before the user starts
+demo_supermarket,Supermarket,সুপারমার্কেট,സൂപ്പർമാർക്കറ്റ്,Supermarket,,,,Example data shown before the user starts
+demo_groceries,Weekly groceries,সপ্তাহের বাজার,ആഴ്ചയിലെ സാധനങ്ങൾ,Lingguhang grocery,,,,Example data shown before the user starts
+demo_market,Fish & vegetable market,মাছ ও সবজি বাজার,"മീൻ, പച്ചക്കറി ചന്ത",Palengke ng isda at gulay,,,,Example data shown before the user starts
+demo_metro,Metro card top-up,মেট্রো কার্ড রিচার্জ,മെട്രോ കാർഡ് റീചാർജ്,Load ng metro card,,,,Example data shown before the user starts
+demo_taxi,Taxi,ট্যাক্সি,ടാക്സി,Taxi,,,,Example data shown before the user starts
+demo_petrol,Petrol,পেট্রল,പെട്രോൾ,Gasolina,,,,Example data shown before the user starts
+demo_lunch,Lunch with friends,বন্ধুদের সাথে দুপুরের খাবার,കൂട്ടുകാരുമായി ഉച്ചഭക്ഷണം,Tanghalian kasama ang barkada,,,,Example data shown before the user starts
+demo_karak,Karak & snacks,কারাক চা ও নাস্তা,"കരക് ചായ, പലഹാരം",Karak at merienda,,,,Example data shown before the user starts
+demo_dinner,Dinner out,বাইরে রাতের খাবার,പുറത്ത് അത്താഴം,Hapunan sa labas,,,,Example data shown before the user starts
+demo_clothes,Clothes,জামাকাপড়,തുണി,Damit,,,,Example data shown before the user starts
+demo_home,Room things,রুমের জিনিস,റൂമിലേക്കുള്ള സാധനങ്ങൾ,Gamit sa kwarto,,,,Example data shown before the user starts
+demo_shoes,Shoes,জুতা,"ചെരിപ്പ്, ഷൂ",Sapatos,,,,Example data shown before the user starts
+demo_cinema,Cinema,সিনেমা,സിനിമ,Sine,,,,Example data shown before the user starts
+lang_pick_title,Choose your language,আপনার ভাষা বেছে নিন,നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക,Piliin ang iyong wika,,,,Language picker
+lang_changed,Language changed,ভাষা বদলানো হয়েছে,ഭാഷ മാറ്റി,Napalitan ang wika,,,,Language picker
+language,Language,ভাষা,ഭാഷ,Wika,,,,
+goal_none_title,What are you saving for?,আপনি কিসের জন্য টাকা জমাচ্ছেন?,എന്തിനു വേണ്ടിയാണ് പണം കൂട്ടിവെക്കുന്നത്?,Para saan ka nag-iipon?,,,,Savings goal screens
+goal_none_text,"Set a goal for home, like a house, a wedding or a shop. We will show how close you are every month.","দেশের জন্য একটা লক্ষ্য ঠিক করুন, যেমন বাড়ি, বিয়ে বা দোকান। প্রতি মাসে দেখাব আপনি কতটা কাছে এলেন।","നാട്ടിലേക്ക് ഒരു ലക്ഷ്യം വെക്കൂ: വീട്, കല്യാണം, കട അങ്ങനെ എന്തെങ്കിലും. ഓരോ മാസവും എത്ര അടുത്തെത്തി എന്ന് ഞങ്ങൾ കാണിക്കാം.","Maglagay ng goal para sa pag-uwi, gaya ng bahay, kasal o negosyo. Ipapakita namin kung gaano ka na kalapit bawat buwan.",,,,Savings goal screens
+goal_create,Set a goal,লক্ষ্য ঠিক করুন,ലക്ഷ്യം വെക്കുക,Maglagay ng goal,,,,Savings goal screens
+goal_new,New goal,নতুন লক্ষ্য,പുതിയ ലക്ഷ്യം,Bagong goal,,,,Savings goal screens
+goals_title,My goals,আমার লক্ষ্য,എന്റെ ലക്ഷ്യങ്ങൾ,Mga goal ko,,,,
+goal_new_title,New goal,নতুন লক্ষ্য,പുതിയ ലക്ഷ്യം,Bagong goal,,,,Savings goal screens
+goal_edit_title,Edit goal,লক্ষ্য বদলান,ലക്ഷ്യം മാറ്റുക,Baguhin ang goal,,,,Savings goal screens
+goal_new_text,What is the big thing you are working for?,কোন বড় স্বপ্নের জন্য কাজ করছেন?,ഏത് വലിയ സ്വപ്നത്തിനു വേണ്ടിയാണ് നിങ്ങൾ അധ്വാനിക്കുന്നത്?,Ano ang malaking pangarap na pinaghihirapan mo?,,,,Savings goal screens
+goal_type,Type of goal,লক্ষ্যের ধরন,ലക്ഷ്യത്തിന്റെ തരം,Uri ng goal,,,,Savings goal screens
+goaltype_house,Build a house,বাড়ি বানানো,വീട് പണിയാൻ,Magpatayo ng bahay,,,,Goal type button (short)
+goaltype_wedding,Wedding,বিয়ে,കല്യാണം,Kasal,,,,Goal type button (short)
+goaltype_business,Business back home,দেশে ব্যবসা,നാട്ടിൽ ബിസിനസ്,Negosyo sa atin,,,,Goal type button (short)
+goaltype_hajj,Hajj / Umrah,হজ / উমরাহ,ഹജ്ജ് / ഉംറ,Hajj / Umrah,,,,Goal type button (short)
+goaltype_emergency,Emergency fund,বিপদের টাকা,അത്യാവശ്യ ഫണ്ട്,Emergency fund,,,,Goal type button (short)
+goaltype_other,Something else,অন্য কিছু,മറ്റെന്തെങ്കിലും,Iba pa,,,,Goal type button (short)
+goal_name,Goal name,লক্ষ্যের নাম,ലക്ഷ്യത്തിന്റെ പേര്,Pangalan ng goal,,,,Savings goal screens
+goal_name_ph,For example: House in my village,যেমন: গ্রামে নিজের বাড়ি,ഉദാഹരണം: നാട്ടിൽ ഒരു വീട്,Halimbawa: Bahay sa probinsya,,,,Savings goal screens
+goal_target,How much you need ({cur}),কত টাকা লাগবে ({cur}),എത്ര പണം വേണം ({cur}),Magkano ang kailangan ({cur}),,,,Savings goal screens
+goal_start,Already saved ({cur}),এর মধ্যে জমানো আছে ({cur}),ഇതിനകം കൂട്ടിവെച്ചത് ({cur}),Naipon na ({cur}),,,,Savings goal screens
+goal_date,When do you want it? (optional),কবে নাগাদ চান? (না দিলেও চলবে),എപ്പോഴേക്ക് വേണം? (നിർബന്ധമില്ല),Kailan mo gusto? (hindi kailangan),,,,Savings goal screens
+goal_date_hint,"If you add a date, we suggest how much to save each payday.","তারিখ দিলে প্রতি বেতনের দিন কত জমাতে হবে, আমরা বলে দেব।","തീയതി ചേർത്താൽ, ഓരോ ശമ്പളദിവസവും എത്ര മാറ്റിവെക്കണമെന്ന് ഞങ്ങൾ പറയാം.","Kung may petsa, sasabihin namin kung magkano ang itatabi tuwing sahod.",,,,Savings goal screens
+goal_photo,Photo (optional),ছবি (না দিলেও চলবে),ഫോട്ടോ (നിർബന്ധമില്ല),Litrato (hindi kailangan),,,,Savings goal screens
+photo_add,Add photo,ছবি দিন,ഫോട്ടോ ചേർക്കുക,Maglagay ng litrato,,,,
+photo_change,Change photo,ছবি বদলান,ഫോട്ടോ മാറ്റുക,Palitan ang litrato,,,,
+photo_remove,Remove,সরান,നീക്കുക,Alisin,,,,
+photo_hint,The photo stays on this phone.,ছবিটা শুধু এই ফোনেই থাকবে।,ഫോട്ടോ ഈ ഫോണിൽ മാത്രമേ ഉണ്ടാകൂ.,Sa phone na ito lang ang litrato.,,,,
+goal_save,Save goal,লক্ষ্য সেভ করুন,ലക്ഷ്യം സേവ് ചെയ്യുക,I-save ang goal,,,,Savings goal screens
+goal_saved,Goal saved,লক্ষ্য সেভ হয়েছে,ലക്ഷ്യം സേവ് ചെയ്തു,Na-save ang goal,,,,Savings goal screens
+goal_pause,Pause this goal,এই লক্ষ্য আপাতত থামান,ഈ ലക്ഷ്യം തൽക്കാലം നിർത്തുക,I-pause muna ang goal na ito,,,,Savings goal screens
+goal_paused,Paused,থামানো,നിർത്തിവെച്ചു,Naka-pause,,,,Savings goal screens
+goal_paused_toast,Goal paused,লক্ষ্য থামানো হয়েছে,ലക്ഷ്യം നിർത്തിവെച്ചു,Na-pause ang goal,,,,Savings goal screens
+goal_done,Reached,পূরণ হয়েছে,നേടി,Naabot na,,,,Savings goal screens
+goal_delete,Delete goal,লক্ষ্য মুছে ফেলুন,ലക്ഷ്യം മായ്ക്കുക,Burahin ang goal,,,,Savings goal screens
+goal_deleted,Goal deleted,লক্ষ্য মুছে ফেলা হয়েছে,ലക്ഷ്യം മായ്ച്ചു,Nabura ang goal,,,,Savings goal screens
+goal_make_active,Make this my goal,এটাকে আমার লক্ষ্য করুন,ഇത് എന്റെ ലക്ഷ്യമാക്കുക,Gawin itong goal ko,,,,Savings goal screens
+goal_saved_of,{saved} saved of {target},{target}-এর মধ্যে {saved} জমা হয়েছে,{target} ൽ {saved} കൂട്ടിവെച്ചു,{saved} na ang naipon sa {target},,,,Savings goal screens
+goal_reached,You reached this goal!,আপনি লক্ষ্য পূরণ করেছেন!,നിങ്ങൾ ഈ ലക്ഷ്യം നേടി!,Naabot mo na ang goal na ito!,,,,Savings goal screens
+pace_text,"At this pace, you reach your goal in {time}.",এভাবে চললে {time}-এ আপনার লক্ষ্য পূরণ হবে।,ഇങ്ങനെ പോയാൽ {time} കൊണ്ട് ലക്ഷ്യം നേടും.,"Sa ganitong takbo, maaabot mo ang goal mo sa loob ng {time}.",,,,Goal card
+pace_none,Put money in this goal to see when you will reach it.,কবে লক্ষ্য পূরণ হবে দেখতে এই লক্ষ্যে কিছু টাকা রাখুন।,എപ്പോൾ ലക്ഷ്യം നേടുമെന്ന് കാണാൻ ഇതിലേക്ക് കുറച്ച് പണം മാറ്റിവെക്കൂ.,Maglagay ng pera sa goal na ito para makita kung kailan mo ito maaabot.,,,,Goal card
+goal_needed_by,"To reach it by {date}, save about {amt} a month.",{date}-এর মধ্যে পেতে হলে মাসে প্রায় {amt} জমাতে হবে।,{date} ആകുമ്പോഴേക്ക് എത്താൻ മാസം ഏകദേശം {amt} മാറ്റിവെക്കണം.,"Para maabot ito pagdating ng {date}, mag-ipon ng mga {amt} kada buwan.",,,,Savings goal screens
+err_goal_name,Give your goal a name.,লক্ষ্যের একটা নাম দিন।,ലക്ഷ്യത്തിന് ഒരു പേര് നൽകുക.,Bigyan ng pangalan ang goal mo.,,,,Error message
+err_goal_target,Enter how much you need. It must be more than zero.,কত টাকা লাগবে লিখুন। শূন্যের বেশি হতে হবে।,എത്ര പണം വേണമെന്ന് എഴുതുക. പൂജ്യത്തിൽ കൂടുതൽ ആയിരിക്കണം.,Ilagay kung magkano ang kailangan. Dapat higit sa zero.,,,,Error message
+dur_years,{n} years,{n} বছর,{n} വർഷം,{n} taon,,,,Time length. {n} is a number
+dur_years_1,1 year,,,,,,,Time length. {n} is a number — Singular form (when the number is 1). Leave empty if your language does not need it
+dur_months,{n} months,{n} মাস,{n} മാസം,{n} buwan,,,,Time length. {n} is a number
+dur_months_1,1 month,,,,,,,Time length. {n} is a number — Singular form (when the number is 1). Leave empty if your language does not need it
+dur_join,{a} {b},{a} {b},{a} {b},{a} at {b},,,,Time length. {n} is a number
+dur_now,now,এখনই,ഇപ്പോൾ തന്നെ,ngayon na,,,,Time length. {n} is a number
+cel_title_25,A quarter of the way!,চার ভাগের এক ভাগ হয়ে গেছে!,നാലിൽ ഒന്ന് കഴിഞ്ഞു!,Isang-kapat na!,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_text_25,You have saved 25% for {goal}. Great start. Keep going!,{goal}-এর 25% জমে গেছে। দারুণ শুরু। চালিয়ে যান!,{goal} എന്ന ലക്ഷ്യത്തിന്റെ 25% കൂട്ടിവെച്ചു. നല്ല തുടക്കം. ഇങ്ങനെ തുടരൂ!,Naipon mo na ang 25% para sa {goal}. Magandang simula. Tuloy lang!,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_title_50,Halfway there!,অর্ধেক পথ পার!,പകുതി എത്തി!,Kalahati na!,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_text_50,Half of {goal} is saved. You have {saved} now.,{goal}-এর অর্ধেক জমে গেছে। এখন আপনার আছে {saved}।,{goal} എന്ന ലക്ഷ്യത്തിന്റെ പകുതി കൂട്ടിവെച്ചു. ഇപ്പോൾ കൈയിൽ {saved} ഉണ്ട്.,Kalahati na ng {goal} ang naipon. May {saved} ka na ngayon.,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_title_75,Almost there!,প্রায় হয়ে এসেছে!,ഏകദേശം എത്തി!,Malapit na!,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_text_75,75% of {goal} is saved. Only a little more to go.,{goal}-এর 75% জমে গেছে। আর অল্প বাকি।,{goal} എന്ന ലക്ഷ്യത്തിന്റെ 75% കൂട്ടിവെച്ചു. ഇനി കുറച്ചു കൂടി മാത്രം.,75% na ng {goal} ang naipon. Kaunti na lang.,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_title_100,You did it!,আপনি পেরেছেন!,നിങ്ങൾ നേടി!,Nagawa mo!,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_text_100,You saved the full amount for {goal}. Your family will be proud.,{goal}-এর পুরো টাকা জমে গেছে। আপনার পরিবার আপনাকে নিয়ে গর্ব করবে।,{goal} എന്ന ലക്ഷ്യത്തിനുള്ള മുഴുവൻ പണവും കൂട്ടിവെച്ചു. നിങ്ങളുടെ കുടുംബം അഭിമാനിക്കും.,Buo mo nang naipon ang para sa {goal}. Proud sa iyo ang pamilya mo.,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_btn,Keep going,চালিয়ে যাই,തുടരാം,Tuloy lang,,,,Celebration screen when a goal reaches 25/50/75/100%
+cel_btn_done,Thank you,ধন্যবাদ,നന്ദി,Salamat,,,,Celebration screen when a goal reaches 25/50/75/100%
+hero_future,This month has not started yet. You can still plan ahead.,এই মাস এখনো শুরু হয়নি। চাইলে আগেই পরিকল্পনা করতে পারেন।,ഈ മാസം തുടങ്ങിയിട്ടില്ല. എങ്കിലും മുൻകൂട്ടി പ്ലാൻ ചെയ്യാം.,Hindi pa nagsisimula ang buwang ito. Pwede ka nang magplano.,,,,Big green box at the top of the Overview
+hero_start,Start the month by adding your salary. Every expense and saving after that comes out of it.,আপনার বেতন যোগ করে মাস শুরু করুন। এরপর সব খরচ আর জমা এই টাকা থেকেই যাবে।,ശമ്പളം ചേർത്ത് മാസം തുടങ്ങുക. പിന്നീടുള്ള എല്ലാ ചെലവും സമ്പാദ്യവും അതിൽ നിന്ന് കുറയും.,Simulan ang buwan sa paglagay ng sahod mo. Lahat ng gastos at ipon ay ibabawas dito.,,,,Big green box at the top of the Overview
+add_salary,Add salary,বেতন যোগ করুন,ശമ്പളം ചേർക്കുക,Ilagay ang sahod,,,,
+hero_left_now,Left to spend this month,এই মাসে খরচ করার মতো বাকি,ഈ മാസം ചെലവാക്കാൻ ബാക്കി,Natitirang pwedeng gastusin ngayong buwan,,,,Big green box at the top of the Overview
+hero_left_past,Left over in {month},{month}-এ বেঁচে গেছে,{month} മാസം മിച്ചം വന്നത്,Natira noong {month},,,,Big green box at the top of the Overview
+hero_per_day,About {amt} a day for the next {n} days,সামনের {n} দিন দিনে প্রায় {amt},അടുത്ത {n} ദിവസം ദിവസേന ഏകദേശം {amt},Mga {amt} kada araw sa susunod na {n} araw,,,,Big green box at the top of the Overview
+hero_per_day_1,About {amt} for the last day,,,,,,,Big green box at the top of the Overview — Singular form (when the number is 1). Leave empty if your language does not need it
+hero_used_up,This month's salary is used up. Spending more now takes from your savings.,এই মাসের বেতন শেষ। এখন খরচ করলে জমানো টাকা থেকে যাবে।,ഈ മാസത്തെ ശമ്പളം തീർന്നു. ഇനി ചെലവാക്കിയാൽ സമ്പാദ്യത്തിൽ നിന്ന് പോകും.,"Ubos na ang sahod ngayong buwan. Kung gagastos pa, sa ipon na kukunin.",,,,Big green box at the top of the Overview
+hero_keeps,keeps {amt} for your {pct}% savings,{pct}% জমানোর জন্য {amt} আলাদা রাখা হয়েছে,{pct}% സമ്പാദ്യത്തിനായി {amt} മാറ്റിവെച്ചിട്ടുണ്ട്,may nakatabing {amt} para sa {pct}% na ipon,,,,Big green box at the top of the Overview
+hero_kept,"You kept {pct} of your income, counting savings.",জমা ধরে আয়ের {pct} রয়ে গেছে।,സമ്പാദ്യം ഉൾപ്പെടെ വരവിന്റെ {pct} ബാക്കിയായി.,"Natira sa iyo ang {pct} ng kita mo, kasama ang ipon.",,,,Big green box at the top of the Overview
+hero_overspent,You spent {amt} more than you earned.,আয়ের চেয়ে {amt} বেশি খরচ হয়েছে।,വരവിനേക്കാൾ {amt} കൂടുതൽ ചെലവായി.,Sobra ng {amt} ang gastos mo kaysa sa kita.,,,,Big green box at the top of the Overview
+key_spent,Spent {pct},খরচ {pct},ചെലവ് {pct},Gastos {pct},,,,Small colour legend
+key_saved,Saved {pct},জমা {pct},സമ്പാദ്യം {pct},Ipon {pct},,,,Small colour legend
+key_unspent,Not spent {pct},খরচ হয়নি {pct},ബാക്കി {pct},Hindi nagastos {pct},,,,Small colour legend
+income,Income,আয়,വരവ്,Kita,,,,
+spent,Spent,খরচ,ചെലവ്,Gastos,,,,
+saved,Saved,জমা,സമ്പാദ്യം,Ipon,,,,
+n_sources,{n} sources,{n}টি উৎস,{n} വഴികൾ,{n} pinagkunan,,,,
+n_sources_1,1 source,,,,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+n_entries,{n} entries,{n}টি হিসাব,{n} കണക്കുകൾ,{n} entry,,,,
+n_entries_1,1 entry,,,,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+pct_of_income,{pct} of income,আয়ের {pct},വരവിന്റെ {pct},{pct} ng kita,,,,
+bills_pending,Fixed bills not added yet,মাসের বিল এখনো যোগ হয়নি,ഈ മാസത്തെ ബില്ലുകൾ ഇനിയും ചേർത്തിട്ടില്ല,Mga bayarin na hindi pa nailalagay,,,,Fixed monthly bills
+add_all,Add all · {amt},সব যোগ করুন · {amt},എല്ലാം ചേർക്കുക · {amt},Idagdag lahat · {amt},,,,
+due_on_day,Due on day {n},মাসের {n} তারিখে,മാസം {n} ന്,Bayaran sa ika-{n},,,,
+budgets,Budgets,বাজেট,ബജറ്റ്,Budget,,,,
+budgets_empty,Give categories a monthly limit to see how close you are.,"খাতগুলোর মাসিক সীমা দিন, তাহলে বুঝবেন কতটা খরচ হলো।",ഓരോ വിഭാഗത്തിനും മാസ പരിധി വെച്ചാൽ എത്ര ചെലവായി എന്ന് കാണാം.,Lagyan ng buwanang limit ang mga kategorya para makita kung malapit ka na.,,,,
+over_by,{amt} over,{amt} বেশি,{amt} കൂടുതൽ,Sobra ng {amt},,,,
+amt_left,{amt} left,{amt} বাকি,{amt} ബാക്കി,{amt} pa,,,,
+x_of_y,{a} of {b},{b}-এর মধ্যে {a},{b} ൽ {a},{a} sa {b},,,,
+recent,Recent,সাম্প্রতিক,പുതിയവ,Pinakabago,,,,
+see_all,See all,সব দেখুন,എല്ലാം കാണുക,Tingnan lahat,,,,
+nothing_logged,Nothing added in {month},{month}-এ কিছু যোগ করা হয়নি,{month} മാസം ഒന്നും ചേർത്തിട്ടില്ല,Walang nailagay noong {month},,,,
+tap_plus,"Tap + to add income, an expense or savings.","আয়, খরচ বা জমা যোগ করতে + চাপুন।","വരവ്, ചെലവ്, സമ്പാദ്യം ചേർക്കാൻ + തൊടുക.","Pindutin ang + para magdagdag ng kita, gastos o ipon.",,,,
+filter_all,All,সব,എല്ലാം,Lahat,,,,
+filter_expense,Expenses,খরচ,ചെലവ്,Gastos,,,,
+filter_income,Income,আয়,വരവ്,Kita,,,,
+filter_saved,Saved,জমা,സമ്പാദ്യം,Ipon,,,,
+search_ph,Search notes or categories,নোট বা খাত খুঁজুন,കുറിപ്പോ വിഭാഗമോ തിരയുക,Hanapin ang tala o kategorya,,,,
+no_match,Nothing found,কিছু পাওয়া যায়নি,ഒന്നും കണ്ടില്ല,Walang nakita,,,,
+no_match_hint,Try another filter or month.,অন্য ফিল্টার বা মাস দেখুন।,മറ്റൊരു ഫിൽട്ടറോ മാസമോ നോക്കുക.,Subukan ang ibang filter o buwan.,,,,
+net_amt,Net {amt},মোট {amt},ആകെ {amt},Kabuuan {amt},,,,
+spent_amt,Spent {amt},খরচ {amt},ചെലവ് {amt},Gastos {amt},,,,
+stats_empty,No numbers for {month} yet,{month}-এর কোনো হিসাব এখনো নেই,{month} മാസത്തെ കണക്കുകൾ ഇനിയും ഇല്ല,Wala pang numero para sa {month},,,,
+stats_empty_hint,"This page fills in as you add income, spending and savings.","আয়, খরচ আর জমা যোগ করলে এই পাতা ভরে উঠবে।",വരവും ചെലവും സമ്പാദ്യവും ചേർക്കുമ്പോൾ ഈ പേജ് നിറയും.,"Mapupuno ito habang naglalagay ka ng kita, gastos at ipon.",,,,
+saved_invested,Saved & invested,জমা ও বিনিয়োগ,സമ്പാദ്യവും നിക്ഷേപവും,Ipon at puhunan,,,,
+saved_split,{a} saved · {b} invested,{a} জমা · {b} বিনিয়োগ,{a} സമ്പാദ്യം · {b} നിക്ഷേപം,{a} ipon · {b} puhunan,,,,
+left_over,Left over,বেঁচে গেছে,മിച്ചം,Natira,,,,
+no_data_last,No data last month,গত মাসের হিসাব নেই,കഴിഞ്ഞ മാസത്തെ കണക്കില്ല,Walang data noong nakaraang buwan,,,,
+vs_last_month,vs last month,গত মাসের তুলনায়,കഴിഞ്ഞ മാസത്തെ അപേക്ഷിച്ച്,kumpara noong nakaraang buwan,,,,
+month_in_brief,{month} in short,{month} সংক্ষেপে,{month} ചുരുക്കത്തിൽ,Buod ng {month},,,,Month name
+ins_top,"{cat} took the most: {amt}, or {pct} of your spending.","সবচেয়ে বেশি খরচ {cat}-এ: {amt}, মানে মোট খরচের {pct}।","ഏറ്റവും കൂടുതൽ ചെലവ് {cat}: {amt}, അതായത് മൊത്തം ചെലവിന്റെ {pct}.","Pinakamalaki ang napunta sa {cat}: {amt}, o {pct} ng gastos mo.",,,,Monthly tips on the Statistics page
+ins_more,You spent {pct} more than in {month}.,{month}-এর চেয়ে {pct} বেশি খরচ হয়েছে।,{month} മാസത്തേക്കാൾ {pct} കൂടുതൽ ചെലവായി.,Mas malaki ng {pct} ang gastos mo kaysa noong {month}.,,,,Monthly tips on the Statistics page
+ins_more_sofar,So far you spent {pct} more than in {month}.,এখন পর্যন্ত {month}-এর চেয়ে {pct} বেশি খরচ হয়েছে।,ഇതുവരെ {month} മാസത്തേക്കാൾ {pct} കൂടുതൽ ചെലവായി.,"Sa ngayon, mas malaki ng {pct} ang gastos mo kaysa noong {month}.",,,,Monthly tips on the Statistics page
+ins_less,You spent {pct} less than in {month}.,{month}-এর চেয়ে {pct} কম খরচ হয়েছে।,{month} മാസത്തേക്കാൾ {pct} കുറവ് ചെലവായി.,Mas maliit ng {pct} ang gastos mo kaysa noong {month}.,,,,Monthly tips on the Statistics page
+ins_less_sofar,So far you spent {pct} less than in {month}.,এখন পর্যন্ত {month}-এর চেয়ে {pct} কম খরচ হয়েছে।,ഇതുവരെ {month} മാസത്തേക്കാൾ {pct} കുറവ് ചെലവായി.,"Sa ngayon, mas maliit ng {pct} ang gastos mo kaysa noong {month}.",,,,Monthly tips on the Statistics page
+ins_saved_ok,You saved {pct} of your income. That meets your {target}% plan.,আয়ের {pct} জমিয়েছেন। আপনার {target}% পরিকল্পনা পূরণ হয়েছে।,വരവിന്റെ {pct} കൂട്ടിവെച്ചു. നിങ്ങളുടെ {target}% പ്ലാൻ നടന്നു.,Naipon mo ang {pct} ng kita mo. Pasok sa {target}% na plano mo.,,,,Monthly tips on the Statistics page
+ins_saved_low,You saved {pct} of your income. Your plan is {target}%.,আয়ের {pct} জমিয়েছেন। আপনার পরিকল্পনা {target}%।,വരവിന്റെ {pct} കൂട്ടിവെച്ചു. നിങ്ങളുടെ പ്ലാൻ {target}% ആണ്.,Naipon mo ang {pct} ng kita mo. Ang plano mo ay {target}%.,,,,Monthly tips on the Statistics page
+ins_over,Over budget in {cats}.,বাজেটের বেশি খরচ: {cats}।,ബജറ്റിൽ കൂടുതൽ ചെലവായത്: {cats}.,Lumampas sa budget: {cats}.,,,,Monthly tips on the Statistics page
+ins_within,Every category is within its budget.,সব খাত বাজেটের মধ্যে আছে।,എല്ലാ വിഭാഗവും ബജറ്റിനുള്ളിലാണ്.,Pasok sa budget ang lahat ng kategorya.,,,,Monthly tips on the Statistics page
+ins_big_day,Your biggest spending day was {day}: {amt}.,সবচেয়ে বেশি খরচের দিন ছিল {day}: {amt}।,ഏറ്റവും കൂടുതൽ ചെലവായ ദിവസം {day}: {amt}.,Pinakamalaking gastos mo ay noong {day}: {amt}.,,,,Monthly tips on the Statistics page
+ins_wants,Wants were {pct} of income.,শখের খরচ ছিল আয়ের {pct}।,ആഗ്രഹങ്ങൾക്കുള്ള ചെലവ് വരവിന്റെ {pct} ആയിരുന്നു.,Ang gastos sa gusto lang ay {pct} ng kita.,,,,Monthly tips on the Statistics page
+ins_wants_high,Wants were {pct} of income. That is above the 30% guide.,শখের খরচ ছিল আয়ের {pct}। এটা 30% সীমার বেশি।,ആഗ്രഹങ്ങൾക്കുള്ള ചെലവ് വരവിന്റെ {pct} ആയിരുന്നു. ഇത് 30% പരിധിയേക്കാൾ കൂടുതലാണ്.,Ang gastos sa gusto lang ay {pct} ng kita. Lampas ito sa 30% na gabay.,,,,Monthly tips on the Statistics page
+savings_rate,Savings rate,জমার হার,സമ്പാദ്യ നിരക്ക്,Porsyento ng ipon,,,,
+target_pct,Plan {pct}%,পরিকল্পনা {pct}%,പ്ലാൻ {pct}%,Plano {pct}%,,,,
+rate_line,{a} of {b} went to savings and investments.,{b}-এর মধ্যে {a} জমা ও বিনিয়োগে গেছে।,{b} ൽ {a} സമ്പാദ്യത്തിലേക്കും നിക്ഷേപത്തിലേക്കും പോയി.,{a} sa {b} ang napunta sa ipon at puhunan.,,,,
+rate_hit,You reached your plan this month.,এই মাসে আপনার পরিকল্পনা পূরণ হয়েছে।,ഈ മാസം നിങ്ങളുടെ പ്ലാൻ നടന്നു.,Naabot mo ang plano mo ngayong buwan.,,,,
+rate_more,Save {amt} more to reach your {pct}% plan.,{pct}% পরিকল্পনা পূরণ করতে আরও {amt} জমান।,{pct}% പ്ലാൻ എത്താൻ {amt} കൂടി മാറ്റിവെക്കുക.,Mag-ipon pa ng {amt} para maabot ang {pct}% na plano.,,,,
+where_money_went,Where your money went,টাকা কোথায় গেল,പണം എവിടെ പോയി,Saan napunta ang pera mo,,,,
+needs_wants,Needs and wants,দরকারি আর শখের খরচ,ആവശ്യങ്ങളും ആഗ്രഹങ്ങളും,Kailangan at gusto lang,,,,
+needs_wants_guide,"A common guide: 50% needs, 30% wants, 20% savings","সাধারণ নিয়ম: 50% দরকারি, 30% শখ, 20% জমা","പൊതുവായ കണക്ക്: 50% ആവശ്യം, 30% ആഗ്രഹം, 20% സമ്പാദ്യം","Karaniwang gabay: 50% kailangan, 30% gusto lang, 20% ipon",,,,
+needs_line,Needs {amt} · {pct} of income,দরকারি {amt} · আয়ের {pct},ആവശ്യം {amt} · വരവിന്റെ {pct},Kailangan {amt} · {pct} ng kita,,,,
+wants_line,Wants {amt} · {pct} of income,শখের {amt} · আয়ের {pct},ആഗ്രഹം {amt} · വരവിന്റെ {pct},Gusto lang {amt} · {pct} ng kita,,,,
+spending_by_day,Spending by day,দিন অনুযায়ী খরচ,ദിവസം തോറുമുള്ള ചെലവ്,Gastos kada araw,,,,
+avg_per_day,average {amt} a day,দিনে গড়ে {amt},ദിവസം ശരാശരി {amt},average na {amt} kada araw,,,,
+versus_month,Compared with {month},{month}-এর সাথে তুলনা,{month} മാസവുമായി താരതമ്യം,Kumpara sa {month},,,,
+col_category,Category,খাত,വിഭാഗം,Kategorya,,,,
+col_this_month,This month,এই মাসে,ഈ മാസം,Ngayong buwan,,,,
+col_change,Change,পার্থক্য,മാറ്റം,Pagbabago,,,,
+no_last_month,Nothing added last month to compare.,তুলনা করার জন্য গত মাসের কোনো হিসাব নেই।,താരതമ്യം ചെയ്യാൻ കഴിഞ്ഞ മാസത്തെ കണക്കില്ല.,Walang nailagay noong nakaraang buwan para ikumpara.,,,,
+biggest_expenses,Biggest expenses,সবচেয়ে বড় খরচ,ഏറ്റവും വലിയ ചെലവുകൾ,Pinakamalaking gastos,,,,
+last_six,Last six months,গত ছয় মাস,കഴിഞ്ഞ ആറ് മാസം,Nakaraang anim na buwan,,,,
+whatif_title,What if?,যদি এমন হয়?,ഇങ്ങനെ ചെയ്താലോ?,Paano kung…?,,,,"""What if"" box on the Statistics page"
+whatif_nogoal,Set a goal to see how small changes bring it closer.,"একটা লক্ষ্য ঠিক করুন, দেখবেন ছোট ছোট বদলে সেটা কত কাছে চলে আসে।",ഒരു ലക്ഷ്യം വെക്കൂ. ചെറിയ മാറ്റങ്ങൾ അതിനെ എത്ര അടുപ്പിക്കുമെന്ന് കാണാം.,Maglagay ng goal para makita kung paano ito mapapalapit ng maliliit na pagbabago.,,,,"""What if"" box on the Statistics page"
+whatif_text,You spent {amt} on {cat} this month. Spend {cut} less here and you reach your goal {n} months sooner.,এই মাসে {cat}-এ খরচ করেছেন {amt}। এখানে {cut} কম খরচ করলে {n} মাস আগেই লক্ষ্য পূরণ হবে।,ഈ മാസം {cat} ന് {amt} ചെലവായി. ഇവിടെ {cut} കുറച്ചു ചെലവാക്കിയാൽ {n} മാസം നേരത്തെ ലക്ഷ്യം നേടാം.,Gumastos ka ng {amt} sa {cat} ngayong buwan. Bawasan ng {cut} dito at maaabot mo ang goal mo nang {n} buwan na mas maaga.,,,,"""What if"" box on the Statistics page"
+whatif_text_1,You spent {amt} on {cat} this month. Spend {cut} less here and you reach your goal 1 month sooner.,,,,,,,"""What if"" box on the Statistics page — Singular form (when the number is 1). Leave empty if your language does not need it"
+whatif_text_nopace,You spent {amt} on {cat} this month. Put {cut} a month from here into your goal and you reach it in {time}.,এই মাসে {cat}-এ খরচ করেছেন {amt}। এখান থেকে মাসে {cut} লক্ষ্যে রাখলে {time}-এ লক্ষ্য পূরণ হবে।,ഈ മാസം {cat} ന് {amt} ചെലവായി. ഇതിൽ നിന്ന് മാസം {cut} ലക്ഷ്യത്തിലേക്ക് മാറ്റിയാൽ {time} കൊണ്ട് ലക്ഷ്യം നേടാം.,"Gumastos ka ng {amt} sa {cat} ngayong buwan. Kung itatabi mo ang {cut} kada buwan mula rito para sa goal mo, maaabot mo ito sa loob ng {time}.",,,,"""What if"" box on the Statistics page"
+whatif_slider,Extra saving each month,প্রতি মাসে বাড়তি জমা,ഓരോ മാസവും അധികം മാറ്റിവെക്കുന്നത്,Dagdag na ipon kada buwan,,,,"""What if"" box on the Statistics page"
+whatif_extra,+{amt} a month,মাসে +{amt},മാസം +{amt},+{amt} kada buwan,,,,"""What if"" box on the Statistics page"
+whatif_move,Move the slider to see when you could reach your goal.,কবে লক্ষ্য পূরণ হতে পারে দেখতে স্লাইডার সরান।,എപ്പോൾ ലക്ഷ്യം നേടാമെന്ന് കാണാൻ സ്ലൈഡർ നീക്കുക.,I-slide para makita kung kailan mo maaabot ang goal mo.,,,,"""What if"" box on the Statistics page"
+whatif_result,You would reach your goal around {date} (in {time}).,{date} নাগাদ লক্ষ্য পূরণ হবে ({time}-এ)।,ഏകദേശം {date} ആകുമ്പോൾ ലക്ഷ്യം നേടും ({time} കൊണ്ട്).,Maaabot mo ang goal mo mga {date} (sa loob ng {time}).,,,,"""What if"" box on the Statistics page"
+whatif_sooner,That is {n} months sooner.,মানে {n} মাস আগে।,അതായത് {n} മാസം നേരത്തെ.,{n} buwan na mas maaga.,,,,"""What if"" box on the Statistics page"
+whatif_sooner_1,That is 1 month sooner.,,,,,,,"""What if"" box on the Statistics page — Singular form (when the number is 1). Leave empty if your language does not need it"
+sent_home_title,Sent home,দেশে পাঠানো টাকা,നാട്ടിലേക്ക് അയച്ച പണം,Padala sa bahay,,,,"""Sent home"" money"
+sent_toward_goal,For my goal,আমার লক্ষ্যের জন্য,എന്റെ ലക്ഷ്യത്തിന്,Para sa goal ko,,,,"""Sent home"" money"
+sent_family,Family support,পরিবারের খরচের জন্য,വീട്ടുചെലവിന്,Para sa pamilya,,,,"""Sent home"" money"
+sent_to_goal,For goal: {goal},লক্ষ্যের জন্য: {goal},ലക്ഷ്യത്തിന്: {goal},Para sa goal: {goal},,,,"""Sent home"" money"
+sent_home_none,Nothing sent home this month yet.,এই মাসে এখনো দেশে টাকা পাঠানো হয়নি।,ഈ മാസം ഇതുവരെ നാട്ടിലേക്ക് പണം അയച്ചിട്ടില്ല.,Wala pang padala ngayong buwan.,,,,"""Sent home"" money"
+sent_ask,Count this toward my goal?,এটা কি আমার লক্ষ্যে ধরব?,ഇത് എന്റെ ലക്ഷ്യത്തിൽ കൂട്ടണോ?,Ibibilang ba ito sa goal ko?,,,,"""Sent home"" money"
+sent_yes,"Yes, for my goal","হ্যাঁ, লক্ষ্যের জন্য","അതെ, ലക്ഷ്യത്തിന്","Oo, para sa goal",,,,"""Sent home"" money"
+sent_no,"No, for family","না, পরিবারের জন্য","വേണ്ട, വീട്ടുചെലവിന്","Hindi, para sa pamilya",,,,"""Sent home"" money"
+goals_section,My goals,আমার লক্ষ্য,എന്റെ ലക്ഷ്യങ്ങൾ,Mga goal ko,,,,
+pay_first_title,Save before you spend,খরচের আগে জমান,ചെലവാക്കും മുമ്പ് മാറ്റിവെക്കുക,Mag-ipon bago gumastos,,,,
+pay_first_text,"When your salary comes in, put this part aside first. The Home screen counts it as already gone.",বেতন পেলে আগে এই অংশটা সরিয়ে রাখুন। হোম পাতায় এটাকে আগেই খরচ ধরা হবে।,ശമ്പളം കിട്ടുമ്പോൾ ആദ്യം ഈ ഭാഗം മാറ്റിവെക്കുക. ഹോം പേജിൽ ഇത് നേരത്തെ പോയതായി കണക്കാക്കും.,"Pagdating ng sahod, itabi muna ang bahaging ito. Sa Home, bawas na agad ito.",,,,
+monthly_budgets,Monthly budgets ({cur}),মাসিক বাজেট ({cur}),മാസ ബജറ്റ് ({cur}),Buwanang budget ({cur}),,,,
+budget_blank,Leave empty for no limit,সীমা না চাইলে খালি রাখুন,പരിധി വേണ്ടെങ്കിൽ ഒഴിച്ചിടുക,Iwanang blangko kung walang limit,,,,
+no_limit,No limit,সীমা নেই,പരിധിയില്ല,Walang limit,,,,
+fixed_bills,Fixed monthly bills,প্রতি মাসের বাঁধা বিল,മാസം തോറുമുള്ള സ്ഥിരം ബില്ലുകൾ,Buwanang bayarin,,,,
+bill_new,New bill,নতুন বিল,പുതിയ ബിൽ,Bagong bayarin,,,,Fixed monthly bills
+bill_new_title,New fixed bill,নতুন বাঁধা বিল,പുതിയ സ്ഥിരം ബിൽ,Bagong buwanang bayarin,,,,Fixed monthly bills
+bill_edit,Edit bill,বিল বদলান,ബിൽ മാറ്റുക,Baguhin ang bayarin,,,,Fixed monthly bills
+bill_name_ph,"Rent, internet, gym…","ভাড়া, ইন্টারনেট, জিম…","വാടക, ഇന്റർനെറ്റ്, ജിം…","Upa, internet, gym…",,,,Fixed monthly bills
+day_of_month,Day of month,মাসের কত তারিখ,മാസത്തിലെ തീയതി,Petsa ng buwan,,,,
+day_n,Day {n},{n} তারিখ,{n} ാം തീയതി,Ika-{n},,,,
+bill_save,Save bill,বিল সেভ করুন,ബിൽ സേവ് ചെയ്യുക,I-save ang bayarin,,,,Fixed monthly bills
+bill_saved,Bill saved,বিল সেভ হয়েছে,ബിൽ സേവ് ചെയ്തു,Na-save ang bayarin,,,,Fixed monthly bills
+bill_delete,Delete bill,বিল মুছে ফেলুন,ബിൽ മായ്ക്കുക,Burahin ang bayarin,,,,Fixed monthly bills
+bill_deleted,Bill deleted,বিল মুছে ফেলা হয়েছে,ബിൽ മായ്ച്ചു,Nabura ang bayarin,,,,Fixed monthly bills
+bill_logged,{name} added,{name} যোগ হয়েছে,{name} ചേർത്തു,Naidagdag ang {name},,,,Fixed monthly bills
+bills_logged,{n} bills added,{n}টি বিল যোগ হয়েছে,{n} ബില്ലുകൾ ചേർത്തു,{n} bayarin ang naidagdag,,,,Fixed monthly bills
+bills_logged_1,1 bill added,,,,,,,Fixed monthly bills — Singular form (when the number is 1). Leave empty if your language does not need it
+bills_total,Total {amt} a month. Add them all from Home with one tap.,মোট মাসে {amt}। হোম পাতা থেকে এক চাপে সব যোগ করুন।,മാസം ആകെ {amt}. ഹോം പേജിൽ നിന്ന് ഒറ്റ തൊടലിൽ എല്ലാം ചേർക്കാം.,Kabuuang {amt} kada buwan. Idagdag lahat mula sa Home sa isang pindot.,,,,Fixed monthly bills
+bills_empty,"Rent, internet, mobile plan. Add them once, then add them each month with one tap.","ভাড়া, ইন্টারনেট, মোবাইল। একবার লিখে রাখুন, তারপর প্রতি মাসে এক চাপে যোগ করুন।","വാടക, ഇന്റർനെറ്റ്, മൊബൈൽ. ഒരിക്കൽ ചേർത്താൽ മതി, പിന്നെ എല്ലാ മാസവും ഒറ്റ തൊടലിൽ ചേർക്കാം.","Upa, internet, mobile plan. Ilagay nang isang beses, tapos idagdag bawat buwan sa isang pindot.",,,,Fixed monthly bills
+err_bill,Give the bill a name and an amount more than zero.,বিলের নাম আর শূন্যের বেশি টাকা লিখুন।,ബില്ലിന് പേരും പൂജ്യത്തിൽ കൂടുതൽ തുകയും നൽകുക.,Lagyan ng pangalan at halagang higit sa zero ang bayarin.,,,,Error message
+your_categories,Your categories,আপনার খাত,നിങ്ങളുടെ വിഭാഗങ്ങൾ,Mga kategorya mo,,,,
+cat_new,New category,নতুন খাত,പുതിയ വിഭാഗം,Bagong kategorya,,,,Category name (short)
+cat_new_title,New category,নতুন খাত,പുതിയ വിഭാഗം,Bagong kategorya,,,,Category name (short)
+cats_text,Add your own income sources or spending categories.,নিজের আয়ের উৎস বা খরচের খাত যোগ করুন।,സ്വന്തം വരവ് വഴികളോ ചെലവ് വിഭാഗങ്ങളോ ചേർക്കുക.,Magdagdag ng sarili mong pinagkukunan ng kita o kategorya ng gastos.,,,,
+cat_name_ph,"Pet care, side business…","পোষা প্রাণী, ছোট ব্যবসা…","വളർത്തുമൃഗം, ചെറിയ ബിസിനസ്…","Alagang hayop, maliit na negosyo…",,,,Category name (short)
+cat_type,Type,ধরন,തരം,Uri,,,,Category name (short)
+cat_type_need,Spending · need,খরচ · দরকারি,ചെലവ് · ആവശ്യം,Gastos · kailangan,,,,Category name (short)
+cat_type_want,Spending · want,খরচ · শখের,ചെലവ് · ആഗ്രഹം,Gastos · gusto lang,,,,Category name (short)
+cat_type_income,Income source,আয়ের উৎস,വരവ് വഴി,Pinagkukunan ng kita,,,,Category name (short)
+cat_add,Add category,খাত যোগ করুন,വിഭാഗം ചേർക്കുക,Idagdag ang kategorya,,,,Category name (short)
+cat_added,Category added,খাত যোগ হয়েছে,വിഭാഗം ചേർത്തു,Naidagdag ang kategorya,,,,Category name (short)
+err_cat,Give the category a name.,খাতের একটা নাম দিন।,വിഭാഗത്തിന് ഒരു പേര് നൽകുക.,Bigyan ng pangalan ang kategorya.,,,,Error message
+settings,Settings,সেটিংস,സെറ്റിംഗ്സ്,Settings,,,,
+currency,Currency,মুদ্রা,കറൻസി,Pera,,,,
+export_csv_text,All entries as a spreadsheet file,সব হিসাব স্প্রেডশিট ফাইল হিসেবে,എല്ലാ കണക്കുകളും സ്പ്രെഡ്ഷീറ്റ് ഫയലായി,Lahat ng entry bilang spreadsheet file,,,,
+export_csv,Export CSV,CSV বের করুন,CSV എടുക്കുക,I-export ang CSV,,,,
+new_entry,New entry,নতুন হিসাব,പുതിയ കണക്ക്,Bagong entry,,,,
+edit_entry,Edit entry,হিসাব বদলান,കണക്ക് മാറ്റുക,Baguhin ang entry,,,,
+amount_in,Amount in {cur},টাকার পরিমাণ ({cur}),തുക ({cur}),Halaga sa {cur},,,,
+count_toward_goal,Count toward a goal,কোন লক্ষ্যে ধরবেন,ഏത് ലക്ഷ്യത്തിൽ കൂട്ടണം,Ibilang sa goal,,,,
+no_goal,No goal,কোনো লক্ষ্যে না,ഒരു ലക്ഷ്യത്തിലും വേണ്ട,Walang goal,,,,
+save_changes,Save changes,বদল সেভ করুন,മാറ്റങ്ങൾ സേവ് ചെയ്യുക,I-save ang pagbabago,,,,
+changes_saved,Changes saved,বদল সেভ হয়েছে,മാറ്റങ്ങൾ സേവ് ചെയ്തു,Na-save ang pagbabago,,,,
+delete_entry,Delete entry,হিসাব মুছে ফেলুন,കണക്ക് മായ്ക്കുക,Burahin ang entry,,,,
+entry_deleted,Entry deleted,হিসাব মুছে ফেলা হয়েছে,കണക്ക് മായ്ച്ചു,Nabura ang entry,,,,
+err_amount,Enter an amount more than zero.,শূন্যের বেশি টাকা লিখুন।,പൂജ്യത്തിൽ കൂടുതൽ തുക എഴുതുക.,Maglagay ng halagang higit sa zero.,,,,Error message
+err_date,Choose a date.,একটা তারিখ বেছে নিন।,ഒരു തീയതി തിരഞ്ഞെടുക്കുക.,Pumili ng petsa.,,,,Error message
+err_save,Could not save. Your phone may be full.,সেভ করা গেল না। ফোনে হয়তো জায়গা নেই।,സേവ് ചെയ്യാൻ പറ്റിയില്ല. ഫോണിൽ സ്ഥലം കുറവായിരിക്കാം.,Hindi ma-save. Baka puno na ang phone mo.,,,,Error message
+psf_text,"Your plan is to put aside {pct} of your salary. Move {amt} to savings now, before spending starts?",আপনার পরিকল্পনা হলো বেতনের {pct} জমানো। খরচ শুরুর আগেই এখন {amt} জমায় রাখবেন?,ശമ്പളത്തിന്റെ {pct} മാറ്റിവെക്കാനാണ് നിങ്ങളുടെ പ്ലാൻ. ചെലവ് തുടങ്ങും മുമ്പ് ഇപ്പോൾ തന്നെ {amt} സമ്പാദ്യത്തിലേക്ക് മാറ്റണോ?,"Ang plano mo ay itabi ang {pct} ng sahod mo. Ilipat ang {amt} sa ipon ngayon, bago ka gumastos?",,,,Payday screen when there is no goal
+psf_btn,Save {amt} now,এখনই {amt} জমান,ഇപ്പോൾ {amt} മാറ്റിവെക്കുക,Itabi ang {amt} ngayon,,,,Payday screen when there is no goal
+moved_to_savings,{amt} moved to savings,{amt} জমায় রাখা হয়েছে,{amt} സമ്പാദ്യത്തിലേക്ക് മാറ്റി,Nailipat ang {amt} sa ipon,,,,
+moved_to_goal,{amt} added to your goal,{amt} লক্ষ্যে যোগ হয়েছে,{amt} ലക്ഷ്യത്തിൽ ചേർത്തു,Naidagdag ang {amt} sa goal mo,,,,
+payday_intro,"Payday! Put money for your goal aside first, before spending starts.",আজ বেতনের দিন! খরচ শুরুর আগে লক্ষ্যের টাকা সরিয়ে রাখুন।,ഇന്ന് ശമ്പളദിവസം! ചെലവ് തുടങ്ങും മുമ്പ് ലക്ഷ്യത്തിനുള്ള പണം മാറ്റിവെക്കൂ.,Sahod na! Itabi muna ang para sa goal mo bago gumastos.,,,,Payday screen: save for the goal before spending
+payday_q,How much goes to {goal} this month?,এই মাসে {goal}-এর জন্য কত রাখবেন?,ഈ മാസം {goal} എന്ന ലക്ഷ്യത്തിന് എത്ര മാറ്റിവെക്കും?,Magkano ang para sa {goal} ngayong buwan?,,,,Payday screen: save for the goal before spending
+payday_hint_date,{left} still to go. This amount gets you there by {date}. You can change it.,আরও {left} বাকি। এই টাকা রাখলে {date}-এর মধ্যে হয়ে যাবে। চাইলে বদলাতে পারেন।,ഇനി {left} കൂടി വേണം. ഈ തുക മാറ്റിവെച്ചാൽ {date} ആകുമ്പോഴേക്ക് എത്താം. വേണമെങ്കിൽ മാറ്റാം.,"{left} pa ang kulang. Sa halagang ito, aabot ka pagdating ng {date}. Pwede mo itong baguhin.",,,,Payday screen: save for the goal before spending
+payday_hint_pct,Suggested: {pct}% of your salary. You can change it.,পরামর্শ: বেতনের {pct}%। চাইলে বদলাতে পারেন।,നിർദ്ദേശം: ശമ്പളത്തിന്റെ {pct}%. വേണമെങ്കിൽ മാറ്റാം.,Mungkahi: {pct}% ng sahod mo. Pwede mo itong baguhin.,,,,Payday screen: save for the goal before spending
+payday_btn,Put it aside,আলাদা করে রাখুন,മാറ്റിവെക്കുക,Itabi ito,,,,Payday screen: save for the goal before spending
+setup_text,"The example goes away and your own month starts. Everything stays on this phone, in {cur}.","উদাহরণ মুছে যাবে, আপনার নিজের মাস শুরু হবে। সব কিছু এই ফোনেই থাকবে, {cur}-এ।","ഉദാഹരണം മാറും, നിങ്ങളുടെ സ്വന്തം മാസം തുടങ്ങും. എല്ലാം ഈ ഫോണിൽ തന്നെ, {cur} ൽ.","Mawawala ang halimbawa at magsisimula ang sarili mong buwan. Lahat ay nasa phone na ito, sa {cur}.",,,,
+setup_salary,This month's salary,এই মাসের বেতন,ഈ മാസത്തെ ശമ്പളം,Sahod ngayong buwan,,,,
+paid_on,Paid on,বেতন পেয়েছেন,ശമ്പളം കിട്ടിയ ദിവസം,Petsa ng sahod,,,,
+setup_share,Save this part of every salary: {pct},প্রতি বেতন থেকে এতটুকু জমান: {pct},ഓരോ ശമ്പളത്തിൽ നിന്നും ഇത്ര മാറ്റിവെക്കുക: {pct},Itabi ito sa bawat sahod: {pct},,,,
+ledger_ready,Your ledger is ready,আপনার হিসাব তৈরি,നിങ്ങളുടെ കണക്ക് പുസ്തകം തയ്യാർ,Handa na ang listahan mo,,,,
+csv_title,Your entries as CSV,আপনার হিসাব CSV আকারে,നിങ്ങളുടെ കണക്കുകൾ CSV ആയി,Mga entry mo bilang CSV,,,,Column title in the exported spreadsheet
+csv_copy_text,Copy this and paste it into a spreadsheet.,এটা কপি করে স্প্রেডশিটে পেস্ট করুন।,ഇത് കോപ്പി ചെയ്ത് സ്പ്രെഡ്ഷീറ്റിൽ ഒട്ടിക്കുക.,Kopyahin ito at i-paste sa spreadsheet.,,,,Column title in the exported spreadsheet
+csv_date,Date,তারিখ,തീയതി,Petsa,,,,Column title in the exported spreadsheet
+csv_type,Type,ধরন,തരം,Uri,,,,Column title in the exported spreadsheet
+csv_category,Category,খাত,വിഭാഗം,Kategorya,,,,Column title in the exported spreadsheet
+csv_amount,Amount ({cur}),টাকা ({cur}),തുക ({cur}),Halaga ({cur}),,,,Column title in the exported spreadsheet
+csv_note,Note,নোট,കുറിപ്പ്,Tala,,,,Column title in the exported spreadsheet
+csv_goal,Goal,লক্ষ্য,ലക്ഷ്യം,Goal,,,,Column title in the exported spreadsheet
+backup_title,Backup & Restore,ব্যাকআপ ও ফিরিয়ে আনা,ബാക്കപ്പും തിരികെ എടുക്കലും,Backup at pagbalik,,,,Backup (Plan page)
+backup_auto_note,"Your phone also backs up this app to your Google account by itself, if phone backup is on.",ফোনের ব্যাকআপ চালু থাকলে ফোন নিজেই এই অ্যাপের ব্যাকআপ আপনার Google অ্যাকাউন্টে রাখে।,ഫോൺ ബാക്കപ്പ് ഓൺ ആണെങ്കിൽ ഫോൺ തന്നെ ഈ ആപ്പ് നിങ്ങളുടെ Google അക്കൗണ്ടിലേക്ക് ബാക്കപ്പ് ചെയ്യും.,"Kusa ring bina-backup ng phone mo ang app na ito sa Google account mo, kung naka-on ang phone backup.",,,,Backup (Plan page)
+last_backup,Last backup: {when},শেষ ব্যাকআপ: {when},അവസാന ബാക്കപ്പ്: {when},Huling backup: {when},,,,
+last_backup_never,No backup yet,এখনো কোনো ব্যাকআপ নেই,ഇതുവരെ ബാക്കപ്പ് ഇല്ല,Wala pang backup,,,,
+restore_warn,This replaces all data on this phone with the backup. We save a copy of your current data on the phone first.,এতে এই ফোনের সব হিসাব মুছে ব্যাকআপের হিসাব বসবে। তার আগে আপনার এখনকার হিসাবের একটা কপি ফোনে রেখে দেওয়া হবে।,ഇത് ഈ ഫോണിലെ എല്ലാ കണക്കുകളും മാറ്റി ബാക്കപ്പിലുള്ളത് വെക്കും. അതിനു മുമ്പ് ഇപ്പോഴത്തെ കണക്കുകളുടെ ഒരു കോപ്പി ഫോണിൽ സൂക്ഷിക്കും.,Papalitan nito ang lahat ng data sa phone na ito ng laman ng backup. Magse-save muna kami ng kopya ng kasalukuyan mong data sa phone.,,,,Restoring a backup
+restore_confirm_title,Replace data on this phone?,এই ফোনের হিসাব বদলে দেবেন?,ഈ ഫോണിലെ കണക്കുകൾ മാറ്റണോ?,Palitan ang data sa phone na ito?,,,,Restoring a backup
+restore_from,Backup from {when},{when}-এর ব্যাকআপ,{when} ലെ ബാക്കപ്പ്,Backup noong {when},,,,Restoring a backup
+restore_this,Restore,ফিরিয়ে আনুন,തിരികെ എടുക്കുക,Ibalik,,,,Restoring a backup
+restore_btn,"Yes, replace my data","হ্যাঁ, বদলে দিন","അതെ, മാറ്റുക","Oo, palitan ang data ko",,,,Restoring a backup
+restoring,Restoring…,ফিরিয়ে আনা হচ্ছে…,തിരികെ എടുക്കുന്നു…,Ibinabalik…,,,,
+restore_done,Data restored,হিসাব ফিরিয়ে আনা হয়েছে,കണക്കുകൾ തിരികെ എടുത്തു,Naibalik na ang data,,,,Restoring a backup
+restore_summary,This backup has {n} entries and {g} goals. Saved {date}.,এই ব্যাকআপে {n}টি হিসাব আর {g}টি লক্ষ্য আছে। রাখা হয়েছিল {date}।,ഈ ബാക്കപ്പിൽ {n} കണക്കുകളും {g} ലക്ഷ്യങ്ങളും ഉണ്ട്. സൂക്ഷിച്ചത് {date}.,May {n} entry at {g} goal ang backup na ito. Na-save noong {date}.,,,,Restoring a backup
+file_save,Save backup file,ব্যাকআপ ফাইল রাখুন,ബാക്കപ്പ് ഫയൽ സൂക്ഷിക്കുക,I-save ang backup file,,,,Backup file
+file_import,Restore from a backup file,ব্যাকআপ ফাইল থেকে ফিরিয়ে আনুন,ബാക്കപ്പ് ഫയലിൽ നിന്ന് തിരികെ എടുക്കുക,Ibalik mula sa backup file,,,,Backup file
+file_saved,Backup file saved,ব্যাকআপ ফাইল রাখা হয়েছে,ബാക്കപ്പ് ഫയൽ സൂക്ഷിച്ചു,Na-save ang backup file,,,,Backup file
+import_title,Import this backup?,এই ব্যাকআপ আনবেন?,ഈ ബാക്കപ്പ് എടുക്കണോ?,Gamitin ang backup na ito?,,,,Importing a backup file
+import_warn,This replaces all data on this phone with the file. We save a copy of your current data on the phone first.,এতে এই ফোনের সব হিসাব মুছে ফাইলের হিসাব বসবে। তার আগে আপনার এখনকার হিসাবের একটা কপি ফোনে রেখে দেওয়া হবে।,ഇത് ഈ ഫോണിലെ എല്ലാ കണക്കുകളും മാറ്റി ഫയലിലുള്ളത് വെക്കും. അതിനു മുമ്പ് ഇപ്പോഴത്തെ കണക്കുകളുടെ ഒരു കോപ്പി ഫോണിൽ സൂക്ഷിക്കും.,Papalitan nito ang lahat ng data sa phone na ito ng laman ng file. Magse-save muna kami ng kopya ng kasalukuyan mong data sa phone.,,,,Importing a backup file
+import_btn,"Yes, import","হ্যাঁ, আনুন","അതെ, എടുക്കുക","Oo, gamitin",,,,Importing a backup file
+copies_title,Copies on this phone,এই ফোনে রাখা কপি,ഈ ഫോണിലെ കോപ്പികൾ,Mga kopya sa phone na ito,,,,Copies saved before a restore
+copies_text,"If something went wrong, put back your data from one of these.",কিছু ভুল হলে এগুলোর একটা থেকে আগের হিসাব ফিরিয়ে আনুন।,എന്തെങ്കിലും തെറ്റിയാൽ ഇവയിൽ ഒന്നിൽ നിന്ന് പഴയ കണക്കുകൾ തിരികെ വെക്കുക.,"Kung may nagkamali, ibalik ang data mo mula sa isa sa mga ito.",,,,Copies saved before a restore
+copies_put_back,Put back,ফিরিয়ে দিন,തിരികെ വെക്കുക,Ibalik,,,,Copies saved before a restore
+err_notfound,That backup was not found.,ব্যাকআপটা পাওয়া যায়নি।,ആ ബാക്കപ്പ് കണ്ടില്ല.,Hindi nakita ang backup na iyon.,,,,Error message
+err_badfile,This is not a Payday Ledger backup file.,এটা পেডে লেজারের ব্যাকআপ ফাইল নয়।,ഇത് പേഡേ ലെഡ്ജറിന്റെ ബാക്കപ്പ് ഫയൽ അല്ല.,Hindi ito backup file ng Payday Ledger.,,,,Error message
+err_io,Could not read or write the file.,ফাইলটা পড়া বা লেখা গেল না।,ഫയൽ വായിക്കാനോ എഴുതാനോ പറ്റിയില്ല.,Hindi mabasa o maisulat ang file.,,,,Error message
+err_photo,Could not use that photo. Try another one.,এই ছবিটা নেওয়া গেল না। অন্য ছবি দিন।,ആ ഫോട്ടോ എടുക്കാൻ പറ്റിയില്ല. മറ്റൊന്ന് നോക്കുക.,Hindi magamit ang litratong iyon. Subukan ang iba.,,,,Error message
+err_unknown,Something went wrong. Please try again.,কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।,എന്തോ പ്രശ്നം സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക.,May nangyaring mali. Pakisubukan ulit.,,,,Error message
+pro_name,Payday Ledger Pro,পেডে লেজার প্রো,പേഡേ ലെഡ്ജർ പ്രോ,Payday Ledger Pro,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_short,"More goals, PDF reports and colour themes","একাধিক লক্ষ্য, PDF রিপোর্ট আর রঙের থিম","കൂടുതൽ ലക്ഷ്യങ്ങൾ, PDF റിപ്പോർട്ട്, നിറങ്ങൾ","Mas maraming goal, PDF report at kulay",,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_see,See Pro,প্রো দেখুন,പ്രോ കാണുക,Tingnan ang Pro,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_intro,Pay once and keep it forever. Pro adds:,"একবার টাকা দিন, সারাজীবন রাখুন। প্রো-তে যা পাবেন:",ഒരിക്കൽ പണം നൽകിയാൽ എന്നും നിങ്ങളുടേത്. പ്രോയിൽ കിട്ടുന്നത്:,"Isang bayad lang, sa iyo na habambuhay. Kasama sa Pro:",,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_b_goals,Save for more than one goal at the same time,একসাথে একাধিক লক্ষ্যের জন্য জমানো,ഒരേ സമയം ഒന്നിലധികം ലക്ഷ്യങ്ങൾക്ക് കൂട്ടിവെക്കാം,Mag-ipon para sa higit sa isang goal nang sabay,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_b_pdf,Monthly report as a PDF to keep or share,"মাসের রিপোর্ট PDF আকারে, রাখতে বা পাঠাতে","മാസ റിപ്പോർട്ട് PDF ആയി, സൂക്ഷിക്കാനോ അയയ്ക്കാനോ",Buwanang report bilang PDF na pwedeng itago o ipadala,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_b_themes,Extra colour themes,বাড়তি রঙের থিম,കൂടുതൽ നിറങ്ങൾ,Dagdag na kulay ng app,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_b_ads,"No ads ever, even if ads come later","কখনো বিজ্ঞাপন নয়, পরে বিজ্ঞাপন এলেও","ഒരിക്കലും പരസ്യം ഇല്ല, പിന്നീട് പരസ്യം വന്നാലും","Walang ads kailanman, kahit magkaroon pa ng ads",,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_free_forever,Everything else stays free forever.,বাকি সব কিছু সবসময় ফ্রি থাকবে।,ബാക്കിയെല്ലാം എന്നും സൗജന്യം.,Libre pa rin habambuhay ang lahat ng iba pa.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_buy,Get Pro,প্রো নিন,പ്രോ എടുക്കുക,Kunin ang Pro,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_buy_price,Get Pro for {price},{price}-এ প্রো নিন,{price} ന് പ്രോ എടുക്കുക,Kunin ang Pro sa halagang {price},,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_restore,Restore purchase,আগের কেনা ফিরিয়ে আনুন,മുമ്പ് വാങ്ങിയത് തിരികെ എടുക്കുക,Ibalik ang nabili,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_once,One payment through Google Play. No subscription.,গুগল প্লে দিয়ে একবারই টাকা। মাসিক চার্জ নেই।,ഗൂഗിൾ പ്ലേ വഴി ഒറ്റത്തവണ പണം. മാസവരി ഇല്ല.,Isang bayad sa Google Play. Walang buwanang bayad.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_active,Pro is on. Thank you for your support!,প্রো চালু আছে। সাথে থাকার জন্য ধন্যবাদ!,പ്രോ ഓണാണ്. പിന്തുണയ്ക്ക് നന്ദി!,Naka-on ang Pro. Salamat sa suporta mo!,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_thanks,Thank you! Pro is on.,ধন্যবাদ! প্রো চালু হয়েছে।,നന്ദി! പ്രോ ഓണായി.,Salamat! Naka-on na ang Pro.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_restored,Your Pro purchase is back.,আপনার প্রো আবার চালু হয়েছে।,നിങ്ങളുടെ പ്രോ തിരികെ കിട്ടി.,Naibalik ang Pro mo.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_not_found,No Pro purchase found on this Google account.,এই গুগল অ্যাকাউন্টে প্রো কেনা পাওয়া যায়নি।,ഈ ഗൂഗിൾ അക്കൗണ്ടിൽ പ്രോ വാങ്ങിയതായി കണ്ടില്ല.,Walang nabiling Pro sa Google account na ito.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_pending,Payment is waiting. Pro turns on when it is complete.,টাকা দেওয়া এখনো বাকি। শেষ হলে প্রো চালু হবে।,പണമടയ്ക്കൽ ബാക്കിയാണ്. പൂർത്തിയാകുമ്പോൾ പ്രോ ഓണാകും.,Hinihintay pa ang bayad. Mao-on ang Pro kapag tapos na.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_error,Google Play is not available right now. Try again later.,গুগল প্লে এখন পাওয়া যাচ্ছে না। পরে চেষ্টা করুন।,ഗൂഗിൾ പ്ലേ ഇപ്പോൾ ലഭ്യമല്ല. പിന്നീട് ശ്രമിക്കുക.,Hindi available ang Google Play ngayon. Subukan ulit mamaya.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_checking,Checking with Google Play…,গুগল প্লে-তে দেখা হচ্ছে…,ഗൂഗിൾ പ്ലേയിൽ നോക്കുന്നു…,Tinitingnan sa Google Play…,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_feature_title,This is part of Pro,এটা প্রো-র অংশ,ഇത് പ്രോയുടെ ഭാഗമാണ്,Bahagi ito ng Pro,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_feature_goals,Saving for more than one goal at the same time is part of Pro.,একসাথে একাধিক লক্ষ্যের জন্য জমানো প্রো-র অংশ।,ഒരേ സമയം ഒന്നിലധികം ലക്ഷ്യങ്ങൾ പ്രോയുടെ ഭാഗമാണ്.,Bahagi ng Pro ang pag-iipon para sa higit sa isang goal nang sabay.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_feature_pdf,Monthly PDF reports are part of Pro.,মাসিক PDF রিপোর্ট প্রো-র অংশ।,മാസ PDF റിപ്പോർട്ട് പ്രോയുടെ ഭാഗമാണ്.,Bahagi ng Pro ang buwanang PDF report.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pro_feature_themes,Extra colour themes are part of Pro.,বাড়তি রঙের থিম প্রো-র অংশ।,കൂടുതൽ നിറങ്ങൾ പ്രോയുടെ ഭാഗമാണ്.,Bahagi ng Pro ang dagdag na kulay.,,,,"Paid ""Pro"" screen (hidden for now, still please translate)"
+pdf_report,PDF report,PDF রিপোর্ট,PDF റിപ്പോർട്ട്,PDF report,,,,PDF report (Pro)
+pdf_report_text,This month's report as a PDF,এই মাসের রিপোর্ট PDF আকারে,ഈ മാസത്തെ റിപ്പോർട്ട് PDF ആയി,Report ngayong buwan bilang PDF,,,,PDF report (Pro)
+pdf_title,Monthly report: {month},মাসের রিপোর্ট: {month},മാസ റിപ്പോർട്ട്: {month},Buwanang report: {month},,,,PDF report (Pro)
+pdf_summary,Summary,সারাংশ,ചുരുക്കം,Buod,,,,PDF report (Pro)
+themes,Colour theme,রঙের থিম,നിറം,Kulay ng app,,,,Colour themes (Pro)
+theme_green,Green,সবুজ,പച്ച,Berde,,,,Colour themes (Pro)
+theme_sea,Sea blue,সমুদ্র নীল,കടൽ നീല,Asul,,,,Colour themes (Pro)
+theme_sand,Sand,বালু রং,മണൽ നിറം,Buhangin,,,,Colour themes (Pro)
+theme_berry,Berry,বেরি,ബെറി,Berry,,,,Colour themes (Pro)
+native_share_csv,Export entries,হিসাব পাঠান,കണക്കുകൾ അയയ്ക്കുക,I-export ang mga entry,,,,Android system screen title
+native_pick_photo,Choose a photo,একটা ছবি বেছে নিন,ഒരു ഫോട്ടോ തിരഞ്ഞെടുക്കുക,Pumili ng litrato,,,,Android system screen title
+nav_settings,Settings,সেটিংস,സെറ്റിംഗ്സ്,Settings,,,,"Bottom menu (very short, 1-2 words)"
+back,Back,পেছনে,തിരികെ,Bumalik,,,,
+change,Change,বদলান,മാറ്റുക,Palitan,,,,
+on,On,চালু,ഓൺ,Naka-on,,,,
+off,Off,বন্ধ,ഓഫ്,Naka-off,,,,
+not_set,Not set,ঠিক করা নেই,വെച്ചിട്ടില്ല,Wala pa,,,,
+phone_only,This works in the phone app.,এটা ফোনের অ্যাপে কাজ করে।,ഇത് ഫോണിലെ ആപ്പിൽ പ്രവർത്തിക്കും.,Gumagana ito sa app sa phone.,,,,
+something_else,Something else,অন্য কিছু,മറ്റെന്തെങ്കിലും,Iba pa,,,,
+welcome_h1,Plan your salary.,বেতনের হিসাব করুন।,ശമ്പളം പ്ലാൻ ചെയ്യുക.,Planuhin ang sahod mo.,,,,
+welcome_h2,Save first.,আগে জমান।,ആദ്യം മാറ്റിവെക്കുക.,Mag-ipon muna.,,,,
+welcome_sub,"See what's left to spend until next payday, and watch your savings grow.","পরের বেতন পর্যন্ত কত খরচ করা যাবে দেখুন, আর আপনার জমা বাড়তে দেখুন।","അടുത്ത ശമ്പളം വരെ എത്ര ചെലവാക്കാം എന്ന് കാണുക, നിങ്ങളുടെ സമ്പാദ്യം വളരുന്നത് കാണുക.","Tingnan kung magkano pa ang pwedeng gastusin hanggang sa susunod na sahod, at panoorin ang paglaki ng ipon mo.",,,,
+welcome_p1,No login. No sign-up.,লগইন নেই। সাইন-আপ নেই।,ലോഗിൻ ഇല്ല. സൈൻ-അപ്പ് ഇല്ല.,Walang login. Walang sign-up.,,,,
+welcome_p2,Your data stays on your phone,আপনার হিসাব আপনার ফোনেই থাকে,നിങ്ങളുടെ കണക്കുകൾ നിങ്ങളുടെ ഫോണിൽ തന്നെ,Nasa phone mo lang ang data mo,,,,
+welcome_p3,No servers. We never see your money.,কোনো সার্ভার নেই। আপনার টাকা আমরা কখনো দেখি না।,സെർവർ ഇല്ല. നിങ്ങളുടെ പണം ഞങ്ങൾ ഒരിക്കലും കാണില്ല.,Walang server. Hindi namin nakikita ang pera mo.,,,,
+welcome_start,Get started,শুরু করুন,തുടങ്ങാം,Magsimula,,,,
+welcome_restore,New phone? Restore your backup,নতুন ফোন? ব্যাকআপ ফিরিয়ে আনুন,പുതിയ ഫോൺ? ബാക്കപ്പ് തിരികെ എടുക്കുക,Bagong phone? Ibalik ang backup mo,,,,
+payday_today,Payday is today,আজ বেতনের দিন,ഇന്ന് ശമ്പള ദിവസം,Sahod ngayon,,,,Payday screen: save for the goal before spending
+payday_in,Payday in {n} days,বেতন আর {n} দিন পর,ശമ്പളത്തിന് {n} ദിവസം കൂടി,Sahod sa loob ng {n} araw,,,,Payday screen: save for the goal before spending
+payday_in_1,Payday tomorrow,বেতন আগামীকাল,ശമ്പളം നാളെ,Sahod bukas,,,,Payday screen: save for the goal before spending — Singular form (when the number is 1). Leave empty if your language does not need it
+hero_per_day_pd,About {amt} a day for the {n} days until payday,"বেতন পর্যন্ত {n} দিন, দিনে প্রায় {amt}","ശമ്പളം വരെയുള്ള {n} ദിവസം, ദിവസം ഏകദേശം {amt}",Mga {amt} kada araw sa {n} araw hanggang sahod,,,,Big green box at the top of the Overview
+hero_per_day_pd_1,About {amt} until payday tomorrow,আগামীকাল বেতন পর্যন্ত প্রায় {amt},നാളെ ശമ്പളം വരെ ഏകദേശം {amt},Mga {amt} hanggang sahod bukas,,,,Big green box at the top of the Overview — Singular form (when the number is 1). Leave empty if your language does not need it
+hero_used,{pct} of spending money used,খরচের টাকার {pct} শেষ,ചെലവിനുള്ള പണത്തിന്റെ {pct} കഴിഞ്ഞു,{pct} ng pang-gastos ang nagamit na,,,,Big green box at the top of the Overview
+days_in,{n} days in,মাসের {n} দিন গেছে,മാസത്തിലെ {n} ദിവസം കഴിഞ്ഞു,Ika-{n} araw ng buwan,,,,
+days_in_1,First day,মাসের প্রথম দিন,മാസത്തിലെ ആദ്യ ദിവസം,Unang araw ng buwan,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+saved_first,Saved first,আগে জমানো,ആദ്യം മാറ്റിവെച്ചത്,Inipon muna,,,,
+goals_see_more,+{n} more goals,আরও {n}টি লক্ষ্য,{n} ലക്ഷ്യങ്ങൾ കൂടി,+{n} pang goal,,,,
+goals_see_more_1,+1 more goal,আরও 1টি লক্ষ্য,1 ലക്ഷ്യം കൂടി,+1 pang goal,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+goal_line_paydays,about {n} paydays to go,আর প্রায় {n}টি বেতন,ഏകദേശം {n} ശമ്പളം കൂടി,mga {n} sahod pa,,,,Savings goal screens
+goal_line_paydays_1,about 1 payday to go,আর প্রায় 1টি বেতন,ഏകദേശം 1 ശമ്പളം കൂടി,mga 1 sahod pa,,,,Savings goal screens — Singular form (when the number is 1). Leave empty if your language does not need it
+goal_line_nopace,add money to see when,টাকা রাখলে সময় দেখাবে,പണം ചേർത്താൽ എപ്പോഴെന്ന് കാണാം,maglagay ng pera para makita kung kailan,,,,Savings goal screens
+goal_paused_line,"paused, money is kept","থামানো, টাকা জমা আছে","നിർത്തിവെച്ചു, പണം സൂക്ഷിച്ചിട്ടുണ്ട്","naka-pause, nandiyan pa ang pera",,,,Savings goal screens
+cat_laundry,Laundry,কাপড় ধোয়া,അലക്ക്,Labada,,,,Category name (short)
+cat_mobile,Mobile & data,মোবাইল ও ডেটা,മൊബൈലും ഡാറ്റയും,Load at data,,,,Category name (short)
+cat_charity,Charity & zakat,দান ও যাকাত,ദാനവും സകാത്തും,Kawanggawa at zakat,,,,Category name (short)
+cat_clothes,Clothes & shoes,জামা ও জুতা,വസ്ത്രവും ചെരുപ്പും,Damit at sapatos,,,,Category name (short)
+cat_loan,Loan payment,ঋণ শোধ,കടം തിരിച്ചടവ്,Bayad sa utang,,,,Category name (short)
+cat_documents,Documents & fees,কাগজপত্র ও ফি,രേഖകളും ഫീസും,Dokumento at bayarin,,,,Category name (short)
+cat_icon,Icon,আইকন,ഐക്കൺ,Icon,,,,Category name (short)
+cat_colour,Colour,রং,നിറം,Kulay,,,,Category name (short)
+cat_new_hint,"Your new category shows up with the others when you add an entry, and in your statistics.",হিসাব যোগ করার সময় আর পরিসংখ্যানে আপনার নতুন ভাগটা অন্যগুলোর সাথে দেখাবে।,കണക്ക് ചേർക്കുമ്പോഴും കണക്കുവിവരങ്ങളിലും പുതിയ വിഭാഗം മറ്റുള്ളവയ്ക്കൊപ്പം കാണും.,"Lalabas ang bagong kategorya kasama ng iba kapag naglagay ka ng entry, at sa statistics mo.",,,,Category name (short)
+icon_n,Icon {n},আইকন {n},ഐക്കൺ {n},Icon {n},,,,
+colour_orange,Orange,কমলা,ഓറഞ്ച്,Orange,,,,
+colour_blue,Blue,নীল,നീല,Asul,,,,
+colour_teal,Teal,ফিরোজা,ഇളം പച്ചനീല,Teal,,,,
+colour_slate,Slate,ধূসর নীল,ചാരനീല,Slate,,,,
+colour_rose,Rose,গোলাপি,റോസ്,Rosas,,,,
+colour_purple,Purple,বেগুনি,പർപ്പിൾ,Lila,,,,
+colour_amber,Yellow,হলুদ,മഞ്ഞ,Dilaw,,,,
+colour_gray,Grey,ধূসর,ചാരം,Abo,,,,
+goaltype_home,Going home,দেশে ফেরা,നാട്ടിലേക്ക് മടങ്ങാൻ,Pag-uwi,,,,Goal type button (short)
+goaltype_plot,Buy a plot,জমি কেনা,സ്ഥലം വാങ്ങാൻ,Bumili ng lupa,,,,Goal type button (short)
+goaltype_flat,Buy a flat,ফ্ল্যাট কেনা,ഫ്ലാറ്റ് വാങ്ങാൻ,Bumili ng condo,,,,Goal type button (short)
+goaltype_education,Children's education,সন্তানের পড়াশোনা,കുട്ടികളുടെ പഠിപ്പ്,Pag-aaral ng anak,,,,Goal type button (short)
+goaltype_medical,Parents' medical care,বাবা-মায়ের চিকিৎসা,മാതാപിതാക്കളുടെ ചികിത്സ,Pagpapagamot ng magulang,,,,Goal type button (short)
+goaltype_loan,Pay off a loan,ঋণ শোধ,കടം തീർക്കാൻ,Bayaran ang utang,,,,Goal type button (short)
+goaltype_vehicle,Motorbike or car,মোটরসাইকেল বা গাড়ি,ബൈക്ക് അല്ലെങ്കിൽ കാർ,Motor o kotse,,,,Goal type button (short)
+goal_pick_title,What are you saving for?,কীসের জন্য জমাচ্ছেন?,എന്തിനു വേണ്ടിയാണ് മാറ്റിവെക്കുന്നത്?,Para saan ang ipon mo?,,,,Savings goal screens
+goal_pick_text,Pick one. You can change the name next.,একটা বাছুন। পরে নাম বদলাতে পারবেন।,ഒന്ന് തിരഞ്ഞെടുക്കുക. പേര് പിന്നീട് മാറ്റാം.,Pumili ng isa. Pwede mong palitan ang pangalan pagkatapos.,,,,Savings goal screens
+goal_when,When do you want it?,কবে লাগবে?,എപ്പോൾ വേണം?,Kailan mo kailangan?,,,,Savings goal screens
+span_years,{n} yrs,{n} বছর,{n} വർഷം,{n} taon,,,,
+span_years_1,1 yr,1 বছর,1 വർഷം,1 taon,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+goal_or_date,or pick a date,অথবা তারিখ বাছুন,അല്ലെങ്കിൽ തീയതി തിരഞ്ഞെടുക്കുക,o pumili ng petsa,,,,Savings goal screens
+goal_put_aside,Put aside each payday,প্রতি বেতনে আলাদা রাখুন,ഓരോ ശമ്പളത്തിലും മാറ്റിവെക്കുക,Itabi kada sahod,,,,Savings goal screens
+goal_ready_by,Ready by {date},{date} এর মধ্যে হবে,{date} ആകുമ്പോൾ തയ്യാർ,Handa na sa {date},,,,Savings goal screens
+goal_share_salary,{pct} of your salary,বেতনের {pct},ശമ്പളത്തിന്റെ {pct},{pct} ng sahod mo,,,,Savings goal screens
+goal_heavy,That's a big share of your salary. A later date may be easier to keep up.,এটা বেতনের অনেক বড় অংশ। আরেকটু পরের তারিখ দিলে চালিয়ে যাওয়া সহজ হবে।,ഇത് ശമ്പളത്തിന്റെ വലിയൊരു ഭാഗമാണ്. കുറച്ചുകൂടി കഴിഞ്ഞുള്ള തീയതി വെച്ചാൽ തുടരാൻ എളുപ്പമാകും.,Malaking bahagi ito ng sahod mo. Mas madaling ituloy kung mas huling petsa.,,,,Savings goal screens
+goal_resume,Resume this goal,এই লক্ষ্য আবার চালু করুন,ഈ ലക്ഷ്യം വീണ്ടും തുടങ്ങുക,Ituloy ulit ang goal na ito,,,,Savings goal screens
+goal_resumed,Goal is active again,লক্ষ্য আবার চালু হয়েছে,ലക്ഷ്യം വീണ്ടും തുടങ്ങി,Tuloy ulit ang goal,,,,Savings goal screens
+goals_saved_all,Saved in all goals,সব লক্ষ্যে জমা,എല്ലാ ലക്ഷ്യങ്ങളിലുമായി,Naipon sa lahat ng goal,,,,
+goals_split_line,"{amt} each payday, shared by {n} goals","প্রতি বেতনে {amt}, {n}টি লক্ষ্যে ভাগ","ഓരോ ശമ്പളത്തിലും {amt}, {n} ലക്ഷ്യങ്ങൾക്ക്","{amt} kada sahod, hati sa {n} goal",,,,
+goals_split_line_1,"{amt} each payday, for 1 goal","প্রতি বেতনে {amt}, 1টি লক্ষ্যে","ഓരോ ശമ്പളത്തിലും {amt}, 1 ലക്ഷ്യത്തിന്","{amt} kada sahod, para sa 1 goal",,,,Singular form (when the number is 1). Leave empty if your language does not need it
+goals_split_none,Choose how each payday's saving is shared.,প্রতি বেতনের জমা কীভাবে ভাগ হবে ঠিক করুন।,ഓരോ ശമ്പളത്തിലെയും സമ്പാദ്യം എങ്ങനെ വീതിക്കണമെന്ന് തീരുമാനിക്കുക.,Piliin kung paano hahatiin ang ipon kada sahod.,,,,
+goals_none_active,No active goals right now.,এখন কোনো চালু লক্ষ্য নেই।,ഇപ്പോൾ നടക്കുന്ന ലക്ഷ്യങ്ങൾ ഇല്ല.,Walang aktibong goal ngayon.,,,,
+goals_paused,Paused,থামানো,നിർത്തിവെച്ചവ,Naka-pause,,,,
+goals_done,Reached,পূরণ হয়েছে,എത്തിയവ,Naabot na,,,,
+goal_add,Add a goal,লক্ষ্য যোগ করুন,ലക്ഷ്യം ചേർക്കുക,Magdagdag ng goal,,,,Savings goal screens
+goals_active_n,{n} active goals,{n}টি চালু লক্ষ্য,{n} നടക്കുന്ന ലക്ഷ്യങ്ങൾ,{n} aktibong goal,,,,
+goals_active_n_1,1 active goal,1টি চালু লক্ষ্য,1 നടക്കുന്ന ലക്ഷ്യം,1 aktibong goal,,,,Singular form (when the number is 1). Leave empty if your language does not need it
+goal_none_short,No goals yet,এখনো কোনো লক্ষ্য নেই,ലക്ഷ്യങ്ങൾ ഇതുവരെ ഇല്ല,Wala pang goal,,,,Savings goal screens
+goal_saved_of_short,saved of {target},{target} এর মধ্যে জমা,{target} ൽ നിന്ന് സമ്പാദിച്ചത്,naipon sa {target},,,,Savings goal screens
+goal_target_date,target {date},লক্ষ্য {date},ലക്ഷ്യം {date},target {date},,,,Savings goal screens
+goal_each_payday,Each payday,প্রতি বেতনে,ഓരോ ശമ്പളത്തിലും,Kada sahod,,,,Savings goal screens
+goal_avg_3,"average, last 3 months",গত 3 মাসের গড়,കഴിഞ്ഞ 3 മാസത്തെ ശരാശരി,average sa huling 3 buwan,,,,Savings goal screens
+goal_at_pace,At this pace,এভাবে চললে,ഇങ്ങനെ പോയാൽ,Sa ganitong takbo,,,,Savings goal screens
+goal_behind,"To be ready by {date}, put aside about {amt} more each payday, or move the date.","{date} এর মধ্যে পেতে হলে প্রতি বেতনে আরও প্রায় {amt} রাখুন, অথবা তারিখ পিছিয়ে দিন।","{date} ആകുമ്പോൾ എത്താൻ ഓരോ ശമ്പളത്തിലും ഏകദേശം {amt} കൂടി മാറ്റിവെക്കുക, അല്ലെങ്കിൽ തീയതി മാറ്റുക.","Para maging handa sa {date}, magtabi ng mga {amt} pa kada sahod, o ilipat ang petsa.",,,,Savings goal screens
+goal_move_date,Move the date,তারিখ বদলান,തീയതി മാറ്റുക,Ilipat ang petsa,,,,Savings goal screens
+goal_on_track,You are on track to be ready by {date}.,"ঠিক পথে আছেন, {date} এর মধ্যে হয়ে যাবে।","ശരിയായ വഴിയിലാണ്, {date} ആകുമ്പോൾ എത്തും.","Nasa tamang takbo ka, handa sa {date}.",,,,Savings goal screens
+goal_history,History,আগের হিসাব,ചരിത്രം,Kasaysayan,,,,Savings goal screens
+goal_history_none,Nothing saved for this goal yet.,এই লক্ষ্যে এখনো কিছু জমা হয়নি।,ഈ ലക്ഷ്യത്തിൽ ഇതുവരെ ഒന്നും വെച്ചിട്ടില്ല.,Wala pang naipon para sa goal na ito.,,,,Savings goal screens
+payday_saving,Payday saving,বেতনের দিনের জমা,ശമ്പള ദിവസത്തെ സമ്പാദ്യം,Ipon sa sahod,,,,Payday screen: save for the goal before spending
+took_out_title,Took out,তুলে নেওয়া,എടുത്തത്,Kinuha,,,,
+take_out,Take out,টাকা তুলুন,പണം എടുക്കുക,Kumuha ng pera,,,,
+take_out_title,Take money out of {goal},{goal} থেকে টাকা তুলুন,{goal} ൽ നിന്ന് പണം എടുക്കുക,Kumuha ng pera sa {goal},,,,
+take_out_text,There is {amt} in this goal. The money you take out goes back to what you have left to spend.,এই লক্ষ্যে {amt} আছে। যা তুলবেন তা খরচের বাকি টাকায় ফিরে যাবে।,ഈ ലക്ഷ്യത്തിൽ {amt} ഉണ്ട്. എടുക്കുന്ന പണം ചെലവാക്കാൻ ബാക്കിയുള്ളതിലേക്ക് തിരികെ പോകും.,May {amt} sa goal na ito. Babalik ang kukunin mo sa natitira mong pang-gastos.,,,,
+take_out_why,What is it for?,কীসের জন্য?,എന്തിനാണ്?,Para saan?,,,,
+took_out_toast,Took out {amt},{amt} তোলা হয়েছে,{amt} എടുത്തു,Kinuha ang {amt},,,,
+add_money,Add money,টাকা রাখুন,പണം ചേർക്കുക,Magdagdag ng pera,,,,
+split_title,Share your saving,জমা ভাগ করুন,സമ്പാദ്യം വീതിക്കുക,Hatiin ang ipon mo,,,,
+split_text,You're saving {amt} first this payday. Choose how much goes to each goal.,এই বেতনে আগে {amt} জমাচ্ছেন। কোন লক্ষ্যে কত যাবে ঠিক করুন।,ഈ ശമ്പളത്തിൽ ആദ്യം {amt} മാറ്റിവെക്കുന്നു. ഓരോ ലക്ഷ്യത്തിനും എത്ര എന്ന് തീരുമാനിക്കുക.,Mag-iipon ka muna ng {amt} sa sahod na ito. Piliin kung magkano ang mapupunta sa bawat goal.,,,,
+split_text_plan,Choose how much of each payday's saving goes to each goal. We fill this in for you on payday.,প্রতি বেতনের জমা থেকে কোন লক্ষ্যে কত যাবে ঠিক করুন। বেতনের দিন আমরা এটা ভরে দেব।,ഓരോ ശമ്പളത്തിലെയും സമ്പാദ്യത്തിൽ നിന്ന് ഓരോ ലക്ഷ്യത്തിനും എത്ര എന്ന് തീരുമാനിക്കുക. ശമ്പള ദിവസം ഞങ്ങൾ ഇത് നിറച്ചുതരും.,Piliin kung magkano sa ipon kada sahod ang mapupunta sa bawat goal. Kami na ang maglalagay nito sa araw ng sahod.,,,,
+split_change,Change split,ভাগ বদলান,വീതം മാറ്റുക,Palitan ang hati,,,,
+amt_to_go,{amt} to go,আর {amt} বাকি,{amt} കൂടി,{amt} pa,,,,
+less_for,Less for {goal},{goal} এ কম,{goal} ന് കുറവ്,Bawasan para sa {goal},,,,
+more_for,More for {goal},{goal} এ বেশি,{goal} ന് കൂടുതൽ,Dagdagan para sa {goal},,,,
+split_even,Split evenly,সমান ভাগ করুন,തുല്യമായി വീതിക്കുക,Hatiin nang pantay,,,,
+split_total,Total: {amt},মোট: {amt},ആകെ: {amt},Kabuuan: {amt},,,,
+split_used,{a} of {b} shared,{b} এর মধ্যে {a} ভাগ হয়েছে,{b} ൽ {a} വീതിച്ചു,{a} sa {b} ang nahati na,,,,
+split_all,All shared,সব ভাগ হয়েছে,മുഴുവൻ വീതിച്ചു,Nahati na lahat,,,,
+split_left,{amt} left,{amt} বাকি,{amt} ബാക്കി,{amt} pa ang natitira,,,,
+split_over,{amt} more than planned,পরিকল্পনার চেয়ে {amt} বেশি,പ്ലാനിനേക്കാൾ {amt} കൂടുതൽ,{amt} na sobra sa plano,,,,
+split_save,Save split,ভাগ সেভ করুন,വീതം സേവ് ചെയ്യുക,I-save ang hati,,,,
+split_saved,Split saved,ভাগ সেভ হয়েছে,വീതം സേവ് ചെയ്തു,Na-save ang hati,,,,
+sg_money,Money,টাকা,പണം,Pera,,,,
+sg_backup,Backup,ব্যাকআপ,ബാക്കപ്പ്,Backup,,,,
+sg_app,App,অ্যাপ,ആപ്പ്,App,,,,
+sg_plan,Planning,পরিকল্পনা,പ്ലാനിംഗ്,Pagpaplano,,,,
+payday_title,Payday & reminders,বেতনের দিন ও মনে করানো,ശമ്പള ദിവസവും ഓർമ്മപ്പെടുത്തലും,Sahod at paalala,,,,Payday screen: save for the goal before spending
+payday_hint_on,We remind you around payday,বেতনের সময় মনে করিয়ে দেব,ശമ്പള സമയത്ത് ഓർമ്മിപ്പിക്കും,Ipapaalala namin sa araw ng sahod,,,,Payday screen: save for the goal before spending
+payday_hint_off,Set your payday to get reminders,মনে করানোর জন্য বেতনের দিন ঠিক করুন,ഓർമ്മപ്പെടുത്തലിന് ശമ്പള ദിവസം വെക്കുക,Ilagay ang araw ng sahod para sa paalala,,,,Payday screen: save for the goal before spending
+payday_day_short,Day {n},{n} তারিখ,{n}-ാം തീയതി,Ika-{n},,,,Payday screen: save for the goal before spending
+payday_my,My payday,আমার বেতনের দিন,എന്റെ ശമ്പള ദിവസം,Araw ng sahod ko,,,,Payday screen: save for the goal before spending
+payday_every,Day {n} of every month,প্রতি মাসের {n} তারিখ,എല്ലാ മാസവും {n}-ാം തീയതി,Ika-{n} ng bawat buwan,,,,Payday screen: save for the goal before spending
+payday_short_months,"In shorter months, a payday of 29 to 31 moves to the last day of the month.",ছোট মাসে 29 থেকে 31 তারিখের বেতন মাসের শেষ দিনে ধরা হবে।,ചെറിയ മാസങ്ങളിൽ 29 മുതൽ 31 വരെയുള്ള ശമ്പള ദിവസം മാസത്തിന്റെ അവസാന ദിവസമാകും.,"Sa mas maikling buwan, ang sahod na 29 hanggang 31 ay lilipat sa huling araw ng buwan.",,,,Payday screen: save for the goal before spending
+payday_clear,I don't have a fixed payday,আমার বেতনের নির্দিষ্ট দিন নেই,എനിക്ക് ഒരു നിശ്ചിത ശമ്പള ദിവസമില്ല,Wala akong takdang araw ng sahod,,,,Payday screen: save for the goal before spending
+payday_remind,Remind me,মনে করিয়ে দিন,ഓർമ്മിപ്പിക്കുക,Ipaalala sa akin,,,,Payday screen: save for the goal before spending
+rem_before,The day before payday,বেতনের আগের দিন,ശമ്പളത്തിന്റെ തലേ ദിവസം,Isang araw bago ang sahod,,,,
+rem_before_hint,Evening heads-up to plan your savings,"সন্ধ্যায় মনে করানো, জমার পরিকল্পনার জন্য",സമ്പാദ്യം പ്ലാൻ ചെയ്യാൻ വൈകുന്നേരം ഓർമ്മിപ്പിക്കും,Paalala sa gabi para planuhin ang ipon,,,,
+rem_on,"On payday, 9:00 AM","বেতনের দিন, সকাল 9টা","ശമ്പള ദിവസം, രാവിലെ 9 മണി","Sa araw ng sahod, 9:00 AM",,,,
+rem_on_hint,Reminder to add your salary,বেতন যোগ করার কথা মনে করানো,ശമ്പളം ചേർക്കാൻ ഓർമ്മിപ്പിക്കും,Paalala na ilagay ang sahod,,,,
+currency_hint,Shown on every amount,সব টাকার অঙ্কে দেখায়,എല്ലാ തുകയിലും കാണിക്കും,Makikita sa bawat halaga,,,,
+pw_title,Backup password,ব্যাকআপ পাসওয়ার্ড,ബാക്കപ്പ് പാസ്‌വേഡ്,Password ng backup,,,,
+pw_on_hint,Backups are locked,ব্যাকআপ তালা দেওয়া,ബാക്കപ്പുകൾ പൂട്ടിയിട്ടുണ്ട്,Naka-lock ang mga backup,,,,
+pw_off_hint,Lock backup files with a password,ব্যাকআপ ফাইলে পাসওয়ার্ড দিন,ബാക്കപ്പ് ഫയലുകൾ പാസ്‌വേഡ് കൊണ്ട് പൂട്ടുക,I-lock ang backup file gamit ang password,,,,
+pw_heading,Lock your backup files,ব্যাকআপ ফাইলে তালা দিন,ബാക്കപ്പ് ഫയലുകൾ പൂട്ടുക,I-lock ang mga backup file mo,,,,
+pw_text,Anyone who finds your backup in WhatsApp or Drive will need this password to open it.,WhatsApp বা Drive এ কেউ আপনার ব্যাকআপ পেলেও এই পাসওয়ার্ড ছাড়া খুলতে পারবে না।,WhatsApp ലോ Drive ലോ നിങ്ങളുടെ ബാക്കപ്പ് ആർക്കെങ്കിലും കിട്ടിയാലും ഈ പാസ്‌വേഡ് ഇല്ലാതെ തുറക്കാൻ കഴിയില്ല.,Kailangan ng password na ito ng sinumang makakita ng backup mo sa WhatsApp o Drive para mabuksan ito.,,,,
+pw_label,Password,পাসওয়ার্ড,പാസ്‌വേഡ്,Password,,,,
+pw_again,Type it again,আবার লিখুন,വീണ്ടും ടൈപ്പ് ചെയ്യുക,I-type ulit,,,,
+pw_show,Show password,পাসওয়ার্ড দেখান,പാസ്‌വേഡ് കാണിക്കുക,Ipakita ang password,,,,
+pw_warn,"Write it down somewhere safe. Payday Ledger has no servers, so we can't reset it for you.","কোথাও নিরাপদে লিখে রাখুন। Payday Ledger এর কোনো সার্ভার নেই, তাই আমরা এটা নতুন করে দিতে পারব না।",എവിടെയെങ്കിലും സുരക്ഷിതമായി എഴുതിവെക്കുക. Payday Ledger ന് സെർവർ ഇല്ലാത്തതിനാൽ ഞങ്ങൾക്ക് ഇത് മാറ്റിത്തരാൻ കഴിയില്ല.,"Isulat ito sa ligtas na lugar. Walang server ang Payday Ledger, kaya hindi namin ito ma-reset para sa iyo.",,,,
+pw_save,Save password,পাসওয়ার্ড সেভ করুন,പാസ്‌വേഡ് സേവ് ചെയ്യുക,I-save ang password,,,,
+pw_saved,Password saved. New backups are locked.,পাসওয়ার্ড সেভ হয়েছে। নতুন ব্যাকআপে তালা থাকবে।,പാസ്‌വേഡ് സേവ് ചെയ്തു. പുതിയ ബാക്കപ്പുകൾ പൂട്ടിയിരിക്കും.,Na-save ang password. Naka-lock na ang mga bagong backup.,,,,
+pw_remove,Remove password,পাসওয়ার্ড সরান,പാസ്‌വേഡ് മാറ്റുക,Alisin ang password,,,,
+pw_remove_title,Remove the backup password?,ব্যাকআপ পাসওয়ার্ড সরাবেন?,ബാക്കപ്പ് പാസ്‌വേഡ് മാറ്റണോ?,Alisin ang password ng backup?,,,,
+pw_remove_text,New backup files will not be locked. Files you saved before still need the old password.,নতুন ব্যাকআপ ফাইলে তালা থাকবে না। আগের ফাইলগুলো খুলতে পুরনো পাসওয়ার্ড লাগবে।,പുതിയ ബാക്കപ്പ് ഫയലുകൾ പൂട്ടില്ല. മുമ്പ് സേവ് ചെയ്ത ഫയലുകൾക്ക് പഴയ പാസ്‌വേഡ് തന്നെ വേണം.,Hindi na naka-lock ang mga bagong backup file. Kailangan pa rin ng lumang password ang mga naunang file.,,,,
+pw_removed,Password removed,পাসওয়ার্ড সরানো হয়েছে,പാസ്‌വേഡ് മാറ്റി,Inalis ang password,,,,
+pw_toggle,Lock backups with a password,ব্যাকআপে পাসওয়ার্ড দিন,ബാക്കപ്പുകൾ പാസ്‌വേഡ് കൊണ്ട് പൂട്ടുക,I-lock ang backup gamit ang password,,,,
+pw_toggle_hint,Needed to open the file on any phone,যেকোনো ফোনে ফাইল খুলতে লাগবে,ഏത് ഫോണിലും ഫയൽ തുറക്കാൻ വേണം,Kailangan para mabuksan ang file sa kahit anong phone,,,,
+pw_unlock_title,This backup is locked,এই ব্যাকআপে তালা দেওয়া,ഈ ബാക്കപ്പ് പൂട്ടിയതാണ്,Naka-lock ang backup na ito,,,,
+pw_unlock_text,Type the password that was used when this backup was saved.,ব্যাকআপ সেভ করার সময় যে পাসওয়ার্ড দিয়েছিলেন সেটা লিখুন।,ഈ ബാക്കപ്പ് സേവ് ചെയ്തപ്പോൾ ഉപയോഗിച്ച പാസ്‌വേഡ് ടൈപ്പ് ചെയ്യുക.,I-type ang password na ginamit noong na-save ang backup na ito.,,,,
+pw_unlock_btn,Open backup,ব্যাকআপ খুলুন,ബാക്കപ്പ് തുറക്കുക,Buksan ang backup,,,,
+err_badpassword,That password is not right. Try again.,পাসওয়ার্ড ঠিক না। আবার চেষ্টা করুন।,പാസ്‌വേഡ് ശരിയല്ല. വീണ്ടും ശ്രമിക്കുക.,Mali ang password. Subukan ulit.,,,,Error message
+err_pw_empty,Type the password.,পাসওয়ার্ড লিখুন।,പാസ്‌വേഡ് ടൈപ്പ് ചെയ്യുക.,I-type ang password.,,,,Error message
+err_pw_short,Use at least 4 letters or numbers.,কমপক্ষে 4টি অক্ষর বা সংখ্যা দিন।,കുറഞ്ഞത് 4 അക്ഷരങ്ങളോ അക്കങ്ങളോ വേണം.,Gumamit ng hindi bababa sa 4 na letra o numero.,,,,Error message
+err_pw_match,The two passwords are not the same.,দুইটা পাসওয়ার্ড এক না।,രണ്ട് പാസ്‌വേഡും ഒരുപോലെയല്ല.,Hindi pareho ang dalawang password.,,,,Error message
+about_title,About & privacy,অ্যাপ ও গোপনীয়তা,ആപ്പും സ്വകാര്യതയും,Tungkol at privacy,,,,
+about_hint,"No login, no sign-up, no servers","লগইন নেই, সাইন-আপ নেই, সার্ভার নেই","ലോഗിൻ ഇല്ല, സൈൻ-അപ്പ് ഇല്ല, സെർവർ ഇല്ല","Walang login, walang sign-up, walang server",,,,
+about_version,"Version {v} · Save first, then spend","সংস্করণ {v} · আগে জমান, পরে খরচ","പതിപ്പ് {v} · ആദ്യം മാറ്റിവെക്കുക, പിന്നെ ചെലവാക്കുക","Bersyon {v} · Mag-ipon muna, saka gumastos",,,,
+about_promise_title,Your data stays with you,আপনার হিসাব আপনার কাছেই থাকে,നിങ്ങളുടെ കണക്കുകൾ നിങ്ങളുടെ കയ്യിൽ,Nasa iyo lang ang data mo,,,,
+about_p1_t,"No login, no sign-up","লগইন নেই, সাইন-আপ নেই","ലോഗിൻ ഇല്ല, സൈൻ-അപ്പ് ഇല്ല","Walang login, walang sign-up",,,,
+about_p1_b,"No account, no email, no phone number. Just open the app and start.","কোনো অ্যাকাউন্ট, ইমেইল বা ফোন নম্বর লাগে না। অ্যাপ খুলে শুরু করুন।","അക്കൗണ്ട്, ഇമെയിൽ, ഫോൺ നമ്പർ ഒന്നും വേണ്ട. ആപ്പ് തുറന്ന് തുടങ്ങിയാൽ മതി.","Walang account, email o phone number. Buksan lang ang app at magsimula.",,,,
+about_p2_t,No servers,কোনো সার্ভার নেই,സെർവർ ഇല്ല,Walang server,,,,
+about_p2_b,Your salary and spending are saved only on your phone. We never see them.,আপনার বেতন আর খরচ শুধু আপনার ফোনে থাকে। আমরা কখনো দেখি না।,നിങ്ങളുടെ ശമ്പളവും ചെലവും നിങ്ങളുടെ ഫോണിൽ മാത്രം. ഞങ്ങൾ ഒരിക്കലും കാണില്ല.,Nasa phone mo lang ang sahod at gastos mo. Hindi namin ito nakikita.,,,,
+about_p3_t,Backups go where you choose,ব্যাকআপ যেখানে চান সেখানে,ബാക്കപ്പ് നിങ്ങൾ പറയുന്നിടത്ത്,Ikaw ang pipili kung saan ang backup,,,,
+about_p3_b,"Your Google account, Drive, WhatsApp or a folder. Only you decide.","আপনার Google অ্যাকাউন্ট, Drive, WhatsApp বা কোনো ফোল্ডার। আপনিই ঠিক করেন।","നിങ്ങളുടെ Google അക്കൗണ്ട്, Drive, WhatsApp അല്ലെങ്കിൽ ഒരു ഫോൾഡർ. നിങ്ങൾ തന്നെ തീരുമാനിക്കും.","Sa Google account mo, Drive, WhatsApp o isang folder. Ikaw ang bahala.",,,,
+about_p4_t,Locked with your password,আপনার পাসওয়ার্ড দিয়ে তালা,നിങ്ങളുടെ പാസ്‌വേഡ് കൊണ്ട് പൂട്ട്,Naka-lock gamit ang password mo,,,,
+about_p4_b,Backup files can be locked so nobody else can open them.,"ব্যাকআপ ফাইলে তালা দেওয়া যায়, যাতে অন্য কেউ খুলতে না পারে।",മറ്റാരും തുറക്കാതിരിക്കാൻ ബാക്കപ്പ് ഫയലുകൾ പൂട്ടാം.,Pwedeng i-lock ang mga backup file para walang ibang makabukas.,,,,
+about_rate,Rate Payday Ledger,Payday Ledger কে রেটিং দিন,Payday Ledger ന് റേറ്റിംഗ് നൽകുക,I-rate ang Payday Ledger,,,,
+about_made_for,Made for people working far from home.,"যারা বাড়ি থেকে দূরে কাজ করেন, তাদের জন্য বানানো।",വീട്ടിൽ നിന്ന് ദൂരെ ജോലി ചെയ്യുന്നവർക്കായി ഉണ്ടാക്കിയത്.,Ginawa para sa mga nagtatrabaho malayo sa pamilya.,,,,
+settings_foot,Payday Ledger {v} · No login · No servers,Payday Ledger {v} · লগইন নেই · সার্ভার নেই,Payday Ledger {v} · ലോഗിൻ ഇല്ല · സെർവർ ഇല്ല,Payday Ledger {v} · Walang login · Walang server,,,,
+bk_ok,Your data is backed up,আপনার হিসাবের ব্যাকআপ আছে,നിങ്ങളുടെ കണക്കുകൾ ബാക്കപ്പ് ചെയ്തിട്ടുണ്ട്,Naka-backup ang data mo,,,,
+bk_none,No backup yet,এখনো ব্যাকআপ নেই,ഇതുവരെ ബാക്കപ്പ് ഇല്ല,Wala pang backup,,,,
+bk_none_hint,Save a backup file now so you don't lose your history if you lose or change your phone.,"এখনই একটা ব্যাকআপ ফাইল রাখুন, যাতে ফোন হারালে বা বদলালে হিসাব না হারায়।",ഫോൺ നഷ്ടപ്പെട്ടാലോ മാറ്റിയാലോ കണക്കുകൾ പോകാതിരിക്കാൻ ഇപ്പോൾ ഒരു ബാക്കപ്പ് ഫയൽ സൂക്ഷിക്കുക.,Mag-save ng backup file ngayon para hindi mawala ang record mo kapag nawala o pinalitan mo ang phone.,,,,
+last_backup_where,Last backup: {when} · {where},শেষ ব্যাকআপ: {when} · {where},അവസാന ബാക്കപ്പ്: {when} · {where},Huling backup: {when} · {where},,,,
+bk_where_file,saved file,ফাইল সেভ,സേവ് ചെയ്ത ഫയൽ,na-save na file,,,,
+bk_where_share,shared file,ফাইল পাঠানো,അയച്ച ഫയൽ,naipadalang file,,,,
+bk_where_weekly,weekly copy,সাপ্তাহিক কপি,ആഴ്ചതോറുമുള്ള കോപ്പി,lingguhang kopya,,,,
+file_save_hint,"Choose Google Drive, Downloads or any folder","Google Drive, Downloads বা যেকোনো ফোল্ডার বাছুন","Google Drive, Downloads അല്ലെങ്കിൽ ഏത് ഫോൾഡറും","Piliin ang Google Drive, Downloads o kahit anong folder",,,,Backup file
+file_share,Share backup file,ব্যাকআপ ফাইল পাঠান,ബാക്കപ്പ് ഫയൽ അയക്കുക,Ipadala ang backup file,,,,Backup file
+file_share_hint,"WhatsApp, email, Telegram, Quick Share…","WhatsApp, ইমেইল, Telegram, Quick Share…","WhatsApp, ഇമെയിൽ, Telegram, Quick Share…","WhatsApp, email, Telegram, Quick Share…",,,,Backup file
+restore_title,Restore,ফিরিয়ে আনা,തിരികെ എടുക്കുക,Ibalik,,,,Restoring a backup
+file_import_hint,Replaces the data on this phone,এই ফোনের হিসাব বদলে যাবে,ഈ ഫോണിലെ കണക്കുകൾ മാറും,Papalitan ang data sa phone na ito,,,,Backup file
+bk_payday,Remind me to back up on payday,বেতনের দিন ব্যাকআপের কথা মনে করান,ശമ്പള ദിവസം ബാക്കപ്പ് ഓർമ്മിപ്പിക്കുക,Ipaalala ang backup sa araw ng sahod,,,,
+bk_payday_hint,Right after you add your salary,বেতন যোগ করার ঠিক পরে,ശമ്പളം ചേർത്തതിന് ഉടനെ,Pagkatapos mong ilagay ang sahod,,,,
+bk_weekly,Weekly copy on this phone,এই ফোনে সাপ্তাহিক কপি,ഈ ഫോണിൽ ആഴ്ചതോറും കോപ്പി,Lingguhang kopya sa phone na ito,,,,
+bk_weekly_hint,Saved in Documents / PaydayLedger,Documents / PaydayLedger এ রাখা হয়,Documents / PaydayLedger ൽ സൂക്ഷിക്കും,Naka-save sa Documents / PaydayLedger,,,,
+bk_foot,Your money data stays on your phone and in places you choose. Payday Ledger has no servers.,আপনার টাকার হিসাব আপনার ফোনে আর আপনার বাছাই করা জায়গায় থাকে। Payday Ledger এর কোনো সার্ভার নেই।,നിങ്ങളുടെ പണത്തിന്റെ കണക്കുകൾ നിങ്ങളുടെ ഫോണിലും നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സ്ഥലങ്ങളിലും മാത്രം. Payday Ledger ന് സെർവർ ഇല്ല.,Nasa phone mo lang at sa mga lugar na pinili mo ang data ng pera mo. Walang server ang Payday Ledger.,,,,
+copy_weekly,"Weekly copy, {when}","সাপ্তাহিক কপি, {when}","ആഴ്ചതോറുമുള്ള കോപ്പി, {when}","Lingguhang kopya, {when}",,,,
+copy_before,"Before a restore, {when}","ফিরিয়ে আনার আগে, {when}","തിരികെ എടുക്കുന്നതിന് മുമ്പ്, {when}","Bago ang pagbalik, {when}",,,,
+bkp_title,Payday! Back up this month?,বেতনের দিন! এই মাসের ব্যাকআপ রাখবেন?,ശമ്പള ദിവസം! ഈ മാസത്തെ ബാക്കപ്പ് എടുക്കണോ?,Sahod na! Mag-backup ngayong buwan?,,,,
+bkp_text,It takes 5 seconds. Your savings history stays safe if you lose or change your phone.,5 সেকেন্ড লাগে। ফোন হারালে বা বদলালেও আপনার জমার হিসাব নিরাপদ থাকবে।,5 സെക്കൻഡ് മതി. ഫോൺ നഷ്ടപ്പെട്ടാലോ മാറ്റിയാലോ നിങ്ങളുടെ സമ്പാദ്യത്തിന്റെ കണക്ക് സുരക്ഷിതമായിരിക്കും.,5 segundo lang. Ligtas ang record ng ipon mo kahit mawala o mapalitan ang phone mo.,,,,
+bkp_off_hint,You can turn this off in Settings › Backup & Restore.,সেটিংস › ব্যাকআপ ও ফিরিয়ে আনা থেকে এটা বন্ধ করা যায়।,സെറ്റിംഗ്സ് › ബാക്കപ്പും തിരികെ എടുക്കലും എന്നതിൽ ഇത് ഓഫ് ചെയ്യാം.,Pwede itong i-off sa Settings › Backup at pagbalik.,,,,
+native_rem_before_title,Payday is tomorrow,আগামীকাল বেতনের দিন,നാളെ ശമ്പള ദിവസം,Sahod bukas,,,,Android system screen title
+native_rem_before_text,Plan what you will put aside first.,আগে কত জমাবেন ঠিক করে রাখুন।,ആദ്യം എത്ര മാറ്റിവെക്കണമെന്ന് പ്ലാൻ ചെയ്യുക.,Planuhin kung magkano ang itatabi mo muna.,,,,Android system screen title
+native_rem_on_title,It's payday!,আজ বেতনের দিন!,ഇന്ന് ശമ്പള ദിവസം!,Sahod na!,,,,Android system screen title
+native_rem_on_text,Add your salary and put your savings aside first.,বেতন যোগ করুন আর আগে জমার টাকা আলাদা রাখুন।,"ശമ്പളം ചേർക്കുക, ആദ്യം സമ്പാദ്യം മാറ്റിവെക്കുക.",Ilagay ang sahod mo at itabi muna ang ipon.,,,,Android system screen title
+native_channel,Payday reminders,বেতনের দিন মনে করানো,ശമ്പള ദിവസ ഓർമ്മപ്പെടുത്തൽ,Paalala sa sahod,,,,Android system screen title
+native_share_backup,Share backup file,ব্যাকআপ ফাইল পাঠান,ബാക്കപ്പ് ഫയൽ അയക്കുക,Ipadala ang backup file,,,,Android system screen title
+native_weekly_folder,PaydayLedger,PaydayLedger,PaydayLedger,PaydayLedger,,,,Android system screen title

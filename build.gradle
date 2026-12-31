@@ -1,0 +1,4 @@
+plugins {
+    // If Android Studio offers a newer Android Gradle Plugin, accepting the upgrade is fine.
+    id 'com.android.application' version '8.13.0' apply false
+}
